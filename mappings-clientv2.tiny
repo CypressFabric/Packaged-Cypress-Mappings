@@ -1,7 +1,7 @@
-tiny	2	0	intermediary	named
+tiny	2	0	obfuscated	deobfuscated
 c	com/jcraft/jogg/Buffer	com/jcraft/jogg/Buffer
-	f	[B	buffer	buffer
 	f	I	BUFFER_INCREMENT	BUFFER_INCREMENT
+	f	[B	buffer	buffer
 	f	I	endbit	endbit
 	f	I	endbyte	endbyte
 	f	[I	mask	mask
@@ -78,317 +78,6 @@ c	com/jcraft/jorbis/Residue2	com/jcraft/jorbis/Residue2
 c	com/jcraft/jorbis/StaticCodeBook	com/jcraft/jorbis/StaticCodeBook
 c	com/jcraft/jorbis/Time0	com/jcraft/jorbis/Time0
 c	com/jcraft/jorbis/Util	com/jcraft/jorbis/Util
-c	net/minecraft/class_1_66	net/minecraft/isom/IsomPreviewApplet
-	f	Lnet/minecraft/class_1_439;	field_1_669	canvas
-c	net/minecraft/class_1_71	net/minecraft/entity/projectile/ArrowEntity
-	f	I	field_1_707	inBlockTicks
-	f	I	field_1_708	block
-	f	I	field_1_709	inAirTicks
-	f	Lnet/minecraft/class_1_820;	field_1_710	shooter
-	f	I	field_1_711	blockX
-	f	Z	field_1_712	inGround
-	f	I	field_1_713	blockY
-	f	I	field_1_714	blockZ
-	f	I	field_1_715	shake
-	m	(Lnet/minecraft/class_1_134;)V	<init>	
-		p	1		world
-	m	(Lnet/minecraft/class_1_134;Lnet/minecraft/class_1_820;)V	<init>	
-		p	1		world
-		p	2		shooter
-	m	(DDDFF)V	method_1_643	shoot
-		p	1		velocityX
-		p	3		velocityY
-		p	5		velocityZ
-		p	7		power
-		p	8		variance
-	m	(Lnet/minecraft/class_1_592;)V	method_1_1866	writeCustomNbt
-		p	1		nbt
-	m	(Lnet/minecraft/class_1_592;)V	method_1_1876	readCustomNbt
-		p	1		nbt
-	m	(Lnet/minecraft/class_1_365;)V	method_1_1891	onPlayerCollision
-		p	1		player
-c	net/minecraft/class_1_72	ext/block/ExtTransparentBlock
-	m	(IILnet/minecraft/class_1_243;Z)V	<init>	
-		p	1		id
-		p	2		metadata
-		p	3		material
-	m	(Lnet/minecraft/class_1_594;IIII)Z	method_1_2308	shouldRenderFace
-		p	1		world
-		p	2		x
-		p	3		y
-		p	4		z
-		p	5		face
-c	net/minecraft/class_1_73	ext/util/command/CommandGPU
-c	net/minecraft/class_1_74	ext/world/gen/hub/HubChunkProviderGenerate
-	f	Lnet/minecraft/class_1_393;	field_1_718	hubWorld
-	f	Ljava/util/Random;	field_1_719	random2
-	m	(Lnet/minecraft/class_1_393;)V	<init>	
-		p	1		hub
-	m	(II)Lnet/minecraft/class_1_518;	method_1_1792	getChunk
-		p	1		chunkX
-		p	2		chunkZ
-	m	(Lnet/minecraft/class_1_602;II)V	method_1_1794	populateChunk
-		p	1		source
-		p	2		chunkX
-		p	3		chunkZ
-c	net/minecraft/class_1_75	ext/client/gui/screen/cheat/ButtonItemCheat
-	f	I	field_1_720	bID
-	f	Lnet/minecraft/class_1_443;	field_1_721	caller
-	m	(IIILjava/lang/String;ILnet/minecraft/class_1_443;)V	<init>	<init>
-		p	6		screen
-c	net/minecraft/class_1_76	net/minecraft/world/explosion/Explosion
-c	net/minecraft/class_1_77	ext/network/packet/Packet210RemoteEntityData
-	f	I	field_1_722	id
-	f	D	field_1_723	px
-	f	D	field_1_724	py
-	f	D	field_1_725	rx
-	f	D	field_1_726	pz
-	f	D	field_1_727	ry
-	m	(IDDDDD)V	<init>	
-		p	1		id
-		p	2		px
-		p	4		py
-		p	6		pz
-		p	8		rx
-		p	10		ry
-	m	(Ljava/io/DataOutputStream;)V	method_1_2109	write
-		p	1		output
-	m	(Ljava/io/DataInputStream;)V	method_1_2110	read
-		p	1		input
-	m	(Lnet/minecraft/class_1_679;)V	method_1_2114	handle
-		p	1		handler
-c	net/minecraft/class_1_78	net/minecraft/client/gui/screen/inventory/menu/CraftingTableScreen
-	f	Lnet/minecraft/class_1_901;	field_1_728	menu
-	m	(Lnet/minecraft/class_1_118;)V	<init>	
-		p	1		playerInventory
-	m	(F)V	method_1_2102	renderMenuBackground
-		p	1		tickDelta
-c	net/minecraft/class_1_79	ext/network/hub/HubServerDetector
-	f	Ljava/lang/String;	field_1_730	__OBFID
-c	net/minecraft/class_1_80	ext/util/command/CommandImpulse
-c	net/minecraft/class_1_81	ext/world/gen/hub/fragment/HubFragment1
-c	net/minecraft/class_1_82	ext/world/gen/hub/fragment/HubFragment4
-c	net/minecraft/class_1_83	ext/client/gui/widget/SliderConfirmWidget
-	f	Lnet/minecraft/class_1_443;	field_1_733	screen
-	m	(Lnet/minecraft/class_1_443;IIIILjava/lang/String;F)V	<init>	
-		p	1		screen
-		p	5		width
-	m	(Lnet/minecraft/client/Minecraft;II)Z	method_1_648	
-		p	1	minecraft	minecraft
-		p	2	integer2	mouseX
-		p	3	integer3	mouseY
-	m	(II)V	method_1_1962	mouseReleased
-		p	1		mouseX
-		p	2		mouseY
-c	net/minecraft/class_1_84	net/minecraft/client/render/entity/GiantRenderer
-	f	F	field_1_734	scale
-	m	(Lnet/minecraft/class_1_236;FF)V	<init>	
-		p	1		model
-		p	2		shadowSize
-		p	3		scale
-	m	(Lnet/minecraft/class_1_426;F)V	method_1_649	applyScale
-	m	(Lnet/minecraft/class_1_820;F)V	method_1_2146	applyScale
-		p	1		entity
-		p	2		scale
-c	net/minecraft/class_1_85	ext/network/CertUtils
-	f	Ljava/lang/String;	field_1_735	publicKey
-	f	Ljava/security/PrivateKey;	field_1_736	loadedPrivateKey
-	f	Ljava/security/PublicKey;	field_1_737	loadedPublicKey
-	m	(Ljava/lang/String;)Ljava/security/PublicKey;	method_1_650	getPublicKey
-	m	()V	method_1_651	makeKeyPail
-	m	(Ljava/lang/String;)Ljava/security/PrivateKey;	method_1_652	getKey
-	m	()V	method_1_653	loadKeys
-	m	(Ljava/lang/String;Ljava/security/PrivateKey;)Ljava/lang/String;	method_1_654	sign
-		p	1		privateKey
-	m	(Ljava/lang/String;Ljava/lang/String;)Z	method_1_655	verify
-c	net/minecraft/class_1_86	ext/newblock/HubDoorBlock
-	m	(ILnet/minecraft/class_1_243;)V	<init>	
-		p	1		id
-		p	2		material
-	m	(II)I	method_1_2301	getSprite
-		p	1		face
-		p	2		metadata
-	m	(Lnet/minecraft/class_1_134;IIILnet/minecraft/class_1_635;)V	method_1_2313	onEntityCollision
-		p	1		world
-		p	2		x
-		p	3		y
-		p	4		z
-		p	5		entity
-c	net/minecraft/class_1_87	net/minecraft/client/gui/screen/GameMenuScreen
-	f	I	field_1_739	ticks
-	f	I	field_1_740	saveStep
-	m	(Lnet/minecraft/class_1_644;)V	method_1_1486	buttonClicked
-		p	1		button
-	m	(IIF)V	method_1_1490	render
-		p	1		mouseX
-		p	2		mouseY
-		p	3		tickDelta
-c	net/minecraft/class_1_88	ext/util/command/CommandGuiVersionString
-c	net/minecraft/class_1_89	ext/inventory/InventoryEssenceCloner
-	f	[Lnet/minecraft/class_1_263;	field_1_742	stackList
-	f	I	field_1_743	gridSize
-	f	Lnet/minecraft/class_1_206;	field_1_744	craftingInventory
-	m	(ILnet/minecraft/class_1_263;Z)V	method_1_656	setInventorySlotContents
-	m	(II)Lnet/minecraft/class_1_263;	method_1_1318	removeItem
-		p	1		slot
-		p	2		amount
-	m	(ILnet/minecraft/class_1_263;)V	method_1_1319	setItem
-		p	1		slot
-		p	2		item
-	m	(I)Lnet/minecraft/class_1_263;	method_1_1321	getItem
-		p	1		slot
-c	net/minecraft/class_1_90	ext/entity/projectile/EntitySpear
-	f	I	field_1_746	inTile
-	f	Lnet/minecraft/class_1_820;	field_1_747	entity
-	f	I	field_1_748	yTile
-	f	I	field_1_749	zTile
-	f	I	field_1_750	xTile
-	f	Z	field_1_751	inGround
-	f	I	field_1_753	shake
-	m	(Lnet/minecraft/class_1_134;)V	<init>	
-		p	1		world
-	m	(Lnet/minecraft/class_1_134;Lnet/minecraft/class_1_820;)V	<init>	
-		p	1		world
-		p	2		entity
-	m	(DDDFF)V	method_1_657	
-		p	1		velocityX
-		p	3		velocityY
-		p	5		velocityZ
-	m	(Lnet/minecraft/class_1_592;)V	method_1_1866	writeCustomNbt
-		p	1		nbt
-	m	(Lnet/minecraft/class_1_592;)V	method_1_1876	readCustomNbt
-		p	1		nbt
-	m	(Lnet/minecraft/class_1_365;)V	method_1_1891	onPlayerCollision
-		p	1		player
-c	net/minecraft/class_1_91	ext/block/LeverExtBlock
-	m	(Lnet/minecraft/class_1_594;IIII)Z	method_1_2277	hasSignal
-		p	1		world
-		p	2		x
-		p	3		y
-		p	4		z
-		p	5		dir
-	m	(Lnet/minecraft/class_1_134;IIILnet/minecraft/class_1_365;)V	method_1_2289	startMining
-		p	1		world
-		p	2		x
-		p	3		y
-		p	4		z
-		p	5		player
-	m	(Lnet/minecraft/class_1_134;III)Z	method_1_2290	canBePlaced
-		p	1		world
-		p	2		x
-		p	3		y
-		p	4		z
-	m	(Lnet/minecraft/class_1_134;III)Lnet/minecraft/class_1_887;	method_1_2298	getCollisionShape
-		p	1		world
-		p	2		x
-		p	3		y
-		p	4		z
-	m	(Lnet/minecraft/class_1_134;IIILnet/minecraft/class_1_365;)Z	method_1_2302	use
-		p	1		world
-		p	2		x
-		p	3		y
-		p	4		z
-		p	5		player
-	m	(Lnet/minecraft/class_1_134;IIII)Z	method_1_2305	hasDirectSignal
-		p	1		world
-		p	2		x
-		p	3		y
-		p	4		z
-		p	5		dir
-	m	(Lnet/minecraft/class_1_594;III)V	method_1_2323	updateShape
-		p	1		world
-		p	2		x
-		p	3		y
-		p	4		z
-	m	(Lnet/minecraft/class_1_134;IIII)V	method_1_2325	neighborChanged
-		p	1		world
-		p	2		x
-		p	3		y
-		p	4		z
-		p	5		neighborBlock
-	m	(Lnet/minecraft/class_1_134;III)V	method_1_2334	onRemoved
-		p	1		world
-		p	2		x
-		p	3		y
-		p	4		z
-	m	(Lnet/minecraft/class_1_134;IIII)V	method_1_2335	updateMetadataOnPlaced
-		p	1		world
-		p	2		x
-		p	3		y
-		p	4		z
-		p	5		face
-	m	(Lnet/minecraft/class_1_134;III)V	method_1_2338	onAdded
-		p	1		world
-		p	2		x
-		p	3		y
-		p	4		z
-c	net/minecraft/class_1_92	net/minecraft/block/BlockGlassSounds
-	m	(Ljava/lang/String;FF)V	<init>	
-		p	1		key
-		p	2		volume
-		p	3		pitch
-c	net/minecraft/class_1_93	net/minecraft/inventory/slot/InventorySlot
-	f	I	field_1_754	id
-		c	The slot's index in its inventory
-	f	Lnet/minecraft/class_1_344;	field_1_755	inventory
-	m	(Lnet/minecraft/class_1_344;I)V	<init>	
-		p	1		inventory
-		p	2		id
-	m	()I	method_1_659	getTexture
-	m	(Lnet/minecraft/class_1_263;)Z	method_1_660	isItemAllowed
-		p	1		item
-	m	()V	method_1_661	markDirty
-	m	(Lnet/minecraft/class_1_263;)V	method_1_662	setItem
-		p	1		item
-	m	()Lnet/minecraft/class_1_263;	method_1_663	getItem
-	m	()V	method_1_664	onItemRemoved
-c	net/minecraft/class_1_94	net/minecraft/network/packet/Packet20AddPlayer
-	f	I	field_1_756	y
-	f	B	field_1_757	pitch
-	f	Ljava/lang/String;	field_1_758	name
-	f	I	field_1_759	itemInHand
-	f	I	field_1_760	id
-	f	I	field_1_761	z
-	f	I	field_1_762	x
-	f	B	field_1_763	yaw
-	m	(Lnet/minecraft/class_1_365;)V	<init>	
-		p	1		player
-	m	(Ljava/io/DataOutputStream;)V	method_1_2109	write
-		p	1		output
-	m	(Ljava/io/DataInputStream;)V	method_1_2110	read
-		p	1		input
-	m	(Lnet/minecraft/class_1_679;)V	method_1_2114	handle
-		p	1		handler
-c	net/minecraft/class_1_95	ext/util/command/CommandPlayDemoFile
-c	net/minecraft/class_1_96	ext/util/command/CommandRMode
-c	net/minecraft/class_1_97	net/minecraft/client/render/Frustum
-	f	Ljava/nio/FloatBuffer;	field_1_766	modelBuffer
-	f	Lnet/minecraft/class_1_97;	field_1_767	INSTANCE
-	f	Ljava/nio/FloatBuffer;	field_1_768	projectionBuffer
-	f	Ljava/nio/FloatBuffer;	field_1_769	clipBuffer
-	m	([[FI)V	method_1_665	normalize
-		p	1		frustum
-		p	2		face
-	m	()V	method_1_666	compute
-	m	()Lnet/minecraft/class_1_241;	method_1_667	getInstance
-c	net/minecraft/class_1_98	ext/newblock/EssenceClonerBlock
-	m	(Lnet/minecraft/class_1_134;IIILnet/minecraft/class_1_365;)Z	method_1_2302	use
-		p	1		world
-		p	2		x
-		p	3		y
-		p	4		z
-		p	5		player
-c	net/minecraft/class_1_99	ext/world/gen/SmoothStoneGenerator
-	m	(Ljava/util/Random;)Ljava/lang/String;	method_1_668	
-		p	1		random
-	m	(Ljava/util/Random;)Lnet/minecraft/class_1_263;	method_1_669	
-		p	1		random
-	m	(Lnet/minecraft/class_1_134;Ljava/util/Random;III)Z	method_1_888	place
-		p	1		world
-		p	2		random
-		p	3		x
-		p	4		y
-		p	5		z
 c	net/minecraft/class_1_100	net/minecraft/entity/mob/monster/SlimeEntity
 	f	F	field_1_770	lastStretch
 	f	I	field_1_771	size
@@ -396,21 +85,21 @@ c	net/minecraft/class_1_100	net/minecraft/entity/mob/monster/SlimeEntity
 	f	I	field_1_773	jumpTimer
 	m	(Lnet/minecraft/class_1_134;)V	<init>	
 		p	1		world
-	m	(I)V	method_1_670	setSize
-		p	1		size
 	m	(Lnet/minecraft/class_1_592;)V	method_1_1866	writeCustomNbt
 		p	1		nbt
 	m	(Lnet/minecraft/class_1_592;)V	method_1_1876	readCustomNbt
 		p	1		nbt
 	m	(Lnet/minecraft/class_1_365;)V	method_1_1891	onPlayerCollision
 		p	1		player
+	m	(I)V	method_1_670	setSize
+		p	1		size
 c	net/minecraft/class_1_101	net/minecraft/client/gui/screen/ConnectScreen
 	f	Lnet/minecraft/class_1_181;	field_1_774	networkHandler
 	f	Z	field_1_775	aborted
 	m	(Lnet/minecraft/client/Minecraft;Ljava/lang/String;I)V	<init>	
-		p	1	minecraft	minecraft
-		p	2	string	adress
-		p	3	integer	port
+		p	1		minecraft
+		p	2		adress
+		p	3		port
 	m	(CI)V	method_1_1474	keyPressed
 		p	1		chr
 		p	2		key
@@ -437,6 +126,13 @@ c	net/minecraft/class_1_104	ext/newblock/TeaDoorBlock
 		p	2		random
 c	net/minecraft/class_1_105	net/minecraft/client/render/entity/PaintingRenderer
 	f	Ljava/util/Random;	field_1_777	random
+	m	(Lnet/minecraft/class_1_635;DDDFF)V	method_1_1386	render
+		p	1		entity
+		p	2		dx
+		p	4		dy
+		p	6		dz
+		p	8		yaw
+		p	9		tickDelta
 	m	(Lnet/minecraft/class_1_356;DDDFF)V	method_1_674	render
 	m	(Lnet/minecraft/class_1_356;IIII)V	method_1_675	renderPainting
 		p	1		painting
@@ -448,13 +144,6 @@ c	net/minecraft/class_1_105	net/minecraft/client/render/entity/PaintingRenderer
 		p	1		painting
 		p	2		u
 		p	3		v
-	m	(Lnet/minecraft/class_1_635;DDDFF)V	method_1_1386	render
-		p	1		entity
-		p	2		dx
-		p	4		dy
-		p	6		dz
-		p	8		yaw
-		p	9		tickDelta
 c	net/minecraft/class_1_106	ext/entity/AmoungEntity
 	f	Z	field_1_778	unusedBool
 	m	(Lnet/minecraft/class_1_134;)V	<init>	
@@ -475,38 +164,6 @@ c	net/minecraft/class_1_108	net/minecraft/block/FireBlock
 	m	(II)V	<init>	
 		p	1		id
 		p	2		sprite
-	m	(III)V	method_1_677	setFlammable
-		p	1		block
-		p	2		flammability
-		p	3		burnChance
-	m	(Lnet/minecraft/class_1_134;III)Z	method_1_678	hasFlammableNeighbor
-		p	1		world
-		p	2		x
-		p	3		y
-		p	4		z
-	m	(Lnet/minecraft/class_1_134;III)I	method_1_679	getSpreadChance
-		p	1		world
-		p	2		x
-		p	3		y
-		p	4		z
-	m	(Lnet/minecraft/class_1_134;IIIILjava/util/Random;)V	method_1_680	burnNeighbor
-		p	1		world
-		p	2		x
-		p	3		y
-		p	4		z
-		p	5		chance
-		p	6		random
-	m	(Lnet/minecraft/class_1_594;III)Z	method_1_681	isFlammable
-		p	1		world
-		p	2		x
-		p	3		y
-		p	4		z
-	m	(Lnet/minecraft/class_1_134;IIII)I	method_1_682	getFlammability
-		p	1		world
-		p	2		x
-		p	3		y
-		p	4		z
-		p	5		min
 	m	(Lnet/minecraft/class_1_134;IIILjava/util/Random;)V	method_1_1914	randomDisplayTick
 		p	1		world
 		p	2		x
@@ -542,6 +199,38 @@ c	net/minecraft/class_1_108	net/minecraft/block/FireBlock
 		p	2		x
 		p	3		y
 		p	4		z
+	m	(III)V	method_1_677	setFlammable
+		p	1		block
+		p	2		flammability
+		p	3		burnChance
+	m	(Lnet/minecraft/class_1_134;III)Z	method_1_678	hasFlammableNeighbor
+		p	1		world
+		p	2		x
+		p	3		y
+		p	4		z
+	m	(Lnet/minecraft/class_1_134;III)I	method_1_679	getSpreadChance
+		p	1		world
+		p	2		x
+		p	3		y
+		p	4		z
+	m	(Lnet/minecraft/class_1_134;IIIILjava/util/Random;)V	method_1_680	burnNeighbor
+		p	1		world
+		p	2		x
+		p	3		y
+		p	4		z
+		p	5		chance
+		p	6		random
+	m	(Lnet/minecraft/class_1_594;III)Z	method_1_681	isFlammable
+		p	1		world
+		p	2		x
+		p	3		y
+		p	4		z
+	m	(Lnet/minecraft/class_1_134;IIII)I	method_1_682	getFlammability
+		p	1		world
+		p	2		x
+		p	3		y
+		p	4		z
+		p	5		min
 c	net/minecraft/class_1_109	ext/util/command/CommandRTexFilter
 c	net/minecraft/class_1_110	net/minecraft/network/packet/Packet33EntityMovePositionAndAngles
 	m	(Ljava/io/DataOutputStream;)V	method_1_2109	write
@@ -623,7 +312,7 @@ c	net/minecraft/class_1_113	ext/newblock/VendingMachineBlock
 		p	1		id
 		p	3		metadata
 		p	4		material
-		p	5	class_1_421	vendingMachine
+		p	5		vendingMachine
 c	net/minecraft/class_1_114	net/minecraft/block/RailNode
 	f	I	field_1_796	y
 	f	I	field_1_797	x
@@ -722,6 +411,14 @@ c	net/minecraft/class_1_118	net/minecraft/entity/mob/player/PlayerInventory
 	f	Z	field_1_818	dirty
 	m	(Lnet/minecraft/class_1_365;)V	<init>	
 		p	1		player
+	m	(II)Lnet/minecraft/class_1_263;	method_1_1318	removeItem
+		p	1		slot
+		p	2		amount
+	m	(ILnet/minecraft/class_1_263;)V	method_1_1319	setItem
+		p	1		slot
+		p	2		item
+	m	(I)Lnet/minecraft/class_1_263;	method_1_1321	getItem
+		p	1		slot
 	m	(Lnet/minecraft/class_1_635;)I	method_1_722	getAttackDamage
 		p	1		target
 	m	()Lnet/minecraft/class_1_263;	method_1_723	getSelectedItem
@@ -763,14 +460,6 @@ c	net/minecraft/class_1_118	net/minecraft/entity/mob/player/PlayerInventory
 	m	()V	method_1_743	tick
 	m	(I)Z	method_1_744	removeOne
 		p	1		item
-	m	(II)Lnet/minecraft/class_1_263;	method_1_1318	removeItem
-		p	1		slot
-		p	2		amount
-	m	(ILnet/minecraft/class_1_263;)V	method_1_1319	setItem
-		p	1		slot
-		p	2		item
-	m	(I)Lnet/minecraft/class_1_263;	method_1_1321	getItem
-		p	1		slot
 c	net/minecraft/class_1_119	ext/client/gui/widget/ButtonSelect
 	m	(IIILjava/lang/String;)V	<init>	
 		p	1		id
@@ -820,7 +509,7 @@ c	net/minecraft/class_1_122	ext/util/command/Command
 		p	3		commandClass
 c	net/minecraft/class_1_123	ext/client/PathDecryptor
 	m	(Ljava/lang/String;)Ljava/lang/String;	method_1_748	decrypt
-		p	0	string	excryptedText
+		p	0		excryptedText
 c	net/minecraft/class_1_124	ext/client/render/model/pongokilldeathshitmachineModel
 	f	Lnet/minecraft/class_1_349;	field_1_828	modelHead
 	f	Lnet/minecraft/class_1_349;	field_1_829	modelBody
@@ -828,9 +517,14 @@ c	net/minecraft/class_1_124	ext/client/render/model/pongokilldeathshitmachineMod
 	f	Lnet/minecraft/class_1_349;	field_1_831	modelRightArm
 	f	Lnet/minecraft/class_1_349;	field_1_832	modelLeftArm
 	f	Lnet/minecraft/class_1_349;	field_1_833	modelRightLeg
+	f	Lnet/minecraft/class_1_539;	field_1_834	LAYER_LOCATION
 	m	(Lnet/minecraft/class_1_349;)V	<init>	
 		p	1		model
+	m	(Ljava/lang/Object;FFFFF)V	method_1_2206	method_1_2206
+	m	(Lnet/minecraft/class_1_635;FFFFF)V	method_1_2206	method_1_2206
+	m	(Lnet/minecraft/class_1_635;FFFFF)V	method_1_752	method_1_2206
 c	net/minecraft/class_1_125	ext/client/render/model/AmoungModel
+	f	[Lnet/minecraft/class_1_255;	field_1_835	model
 	m	(FFFFFF)V	method_1_1063	render
 		p	1		walkAnimationProgress
 		p	2		walkAnimationSpeed
@@ -959,6 +653,30 @@ c	net/minecraft/class_1_134	net/minecraft/world/World
 		p	3		seed
 	m	(Ljava/lang/String;)V	<init>	
 		p	1		saveName
+	m	(III)I	method_1_1776	getBlock
+		p	1		x
+		p	2		y
+		p	3		z
+	m	(III)Z	method_1_1777	isSolidBlock
+		p	1		x
+		p	2		y
+		p	3		z
+	m	(III)I	method_1_1778	getBlockMetadata
+		p	1		x
+		p	2		y
+		p	3		z
+	m	(III)F	method_1_1779	getBrightness
+		p	1		x
+		p	2		y
+		p	3		z
+	m	(III)Lnet/minecraft/class_1_243;	method_1_1780	getMaterial
+		p	1		x
+		p	2		y
+		p	3		z
+	m	(III)Lnet/minecraft/class_1_544;	method_1_1781	getBlockEntity
+		p	1		x
+		p	2		y
+		p	3		z
 	m	()Z	method_1_758	isSunny
 	m	(Lnet/minecraft/class_1_887;)Z	method_1_759	isUnobstructed
 		p	1		bounds
@@ -1338,30 +1056,6 @@ c	net/minecraft/class_1_134	net/minecraft/world/World
 		p	5		maxX
 		p	6		maxY
 		p	7		maxZ
-	m	(III)I	method_1_1776	getBlock
-		p	1		x
-		p	2		y
-		p	3		z
-	m	(III)Z	method_1_1777	isSolidBlock
-		p	1		x
-		p	2		y
-		p	3		z
-	m	(III)I	method_1_1778	getBlockMetadata
-		p	1		x
-		p	2		y
-		p	3		z
-	m	(III)F	method_1_1779	getBrightness
-		p	1		x
-		p	2		y
-		p	3		z
-	m	(III)Lnet/minecraft/class_1_243;	method_1_1780	getMaterial
-		p	1		x
-		p	2		y
-		p	3		z
-	m	(III)Lnet/minecraft/class_1_544;	method_1_1781	getBlockEntity
-		p	1		x
-		p	2		y
-		p	3		z
 c	net/minecraft/class_1_135	ext/util/command/CommandMCMinimap
 c	net/minecraft/class_1_136	net/minecraft/block/GlassBlock
 	m	(IILnet/minecraft/class_1_243;Z)V	<init>	
@@ -1375,12 +1069,6 @@ c	net/minecraft/class_1_137	net/minecraft/block/JukeboxBlock
 	m	(II)V	<init>	
 		p	1		id
 		p	2		sprite
-	m	(Lnet/minecraft/class_1_134;IIII)V	method_1_868	removeRecord
-		p	1		world
-		p	2		x
-		p	3		y
-		p	4		z
-		p	5		metadata
 	m	(I)I	method_1_1917	getSprite
 		p	1		face
 	m	(Lnet/minecraft/class_1_134;IIILnet/minecraft/class_1_365;)Z	method_1_1922	use
@@ -1396,6 +1084,12 @@ c	net/minecraft/class_1_137	net/minecraft/block/JukeboxBlock
 		p	4		z
 		p	5		metadata
 		p	6		luck
+	m	(Lnet/minecraft/class_1_134;IIII)V	method_1_868	removeRecord
+		p	1		world
+		p	2		x
+		p	3		y
+		p	4		z
+		p	5		metadata
 c	net/minecraft/class_1_138	ext/world/gen/hub/WorldGenHub
 	m	(Lnet/minecraft/class_1_134;Ljava/util/Random;III)Z	method_1_888	place
 		p	1		world
@@ -1428,16 +1122,6 @@ c	net/minecraft/class_1_139	net/minecraft/entity/vehicle/MinecartEntity
 		p	4		y
 		p	6		z
 		p	8		type
-	m	(DDD)Lnet/minecraft/class_1_112;	method_1_869	snapPositionToRail
-		p	1		x
-		p	3		y
-		p	5		z
-	m	(DDDD)Lnet/minecraft/class_1_112;	method_1_870	snapPositionToRailWithOffset
-		c	This method is used to determine the minecart's render orientation, by computing a position along the rail slightly before and slightly after the minecart's actual position.
-		p	1		x
-		p	3		y
-		p	5		z
-		p	7		offset
 	m	(II)Lnet/minecraft/class_1_263;	method_1_1318	removeItem
 		p	1		slot
 		p	2		amount
@@ -1466,24 +1150,49 @@ c	net/minecraft/class_1_139	net/minecraft/entity/vehicle/MinecartEntity
 		p	9		steps
 	m	(Lnet/minecraft/class_1_635;)V	method_1_1893	push
 		p	1		entity
+	m	(DDD)Lnet/minecraft/class_1_112;	method_1_869	snapPositionToRail
+		p	1		x
+		p	3		y
+		p	5		z
+	m	(DDDD)Lnet/minecraft/class_1_112;	method_1_870	snapPositionToRailWithOffset
+		c	This method is used to determine the minecart's render orientation, by computing a position along the rail slightly before and slightly after the minecart's actual position.
+		p	1		x
+		p	3		y
+		p	5		z
+		p	7		offset
 c	net/minecraft/class_1_140	ext/world/SyntheticEnumHouseBig
 c	net/minecraft/class_1_141	ext/world/zm/ZMWorld
+	f	I	field_1_922	zombiesKilled
+	f	J	field_1_923	lastWaveTick
 	f	Z	field_1_924	timeStop
 	f	[Lnet/minecraft/class_1_263;	field_1_925	startingItems
+	f	Ljava/util/List;	field_1_928	zombies
 	f	Ljava/util/List;	field_1_929	enemySpawnLocations
 	f	I	field_1_930	wave
 	f	J	field_1_931	ticksSurvived
+	f	I	field_1_932	zombiesAlavie
 	m	(Ljava/io/File;Ljava/lang/String;)V	<init>	
 		p	1		dir
 		p	2		saveName
 	m	(ZLnet/minecraft/class_1_493;)V	method_1_772	save
 		p	1		saveEntities
 		p	2		progressListener
-	m	(Lnet/minecraft/class_1_345;)V	method_1_871	
+	m	(Lnet/minecraft/class_1_345;)V	method_1_871	onZombieKill
 		p	1		zombie
-	m	(Lnet/minecraft/class_1_365;)V	method_1_877	
+	m	()Lnet/minecraft/class_1_290;	method_1_872	getSpawnPoint
+	m	(Lnet/minecraft/class_1_345;)Z	method_1_873	respawnZombie
+		p	1		zombie
+	m	()V	method_1_874	onPlayerDie
+	m	(Lnet/minecraft/class_1_421;)I	method_1_875	getPricePerPerk
+	m	(Lnet/minecraft/class_1_290;I)V	method_1_876	onBuy
+	m	(Lnet/minecraft/class_1_365;)V	method_1_877	onPlayerTick
 		p	1		player
+	m	()I	method_1_878	getFixedWorldTime
+	m	()V	method_1_879	spawnZombie
 	m	(Lnet/minecraft/class_1_290;Lnet/minecraft/class_1_290;)V	method_1_880	addWireframe
+	m	(Lnet/minecraft/class_1_290;)I	method_1_881	getPrice
+		p	1		blockPos
+	m	(Z)Lnet/minecraft/class_1_863;	method_1_882	pickSpawner
 c	net/minecraft/class_1_142	net/minecraft/item/FoodItem
 	f	I	field_1_933	hungerPoints
 	m	(II)V	<init>	
@@ -1497,8 +1206,8 @@ c	net/minecraft/class_1_143	ext/util/demo/DemoChatEvent
 	f	Ljava/lang/String;	field_1_934	message
 	f	J	field_1_935	time
 	m	(JLjava/lang/String;)V	<init>	
-		p	1	long1	time
-		p	3	string	message
+		p	1		time
+		p	3		message
 	m	(Lnet/minecraft/class_1_613;)V	method_1_883	apply
 c	net/minecraft/class_1_144	net/minecraft/isom/IsomPreviewCanvasThreadUnknownClass1
 c	net/minecraft/class_1_145	net/minecraft/client/render/block/entity/BlockEntityRenderer
@@ -1517,7 +1226,7 @@ c	net/minecraft/class_1_145	net/minecraft/client/render/block/entity/BlockEntity
 c	net/minecraft/class_1_146	ext/block/CactusExtBlock
 	m	(II)V	<init>	<init>
 		p	1		id
-		p	2	integer2	metadata
+		p	2		metadata
 	m	(Lnet/minecraft/class_1_134;III)Lnet/minecraft/class_1_887;	method_1_2287	getOutlineShape
 		p	1		world
 		p	2		x
@@ -1690,8 +1399,8 @@ c	net/minecraft/class_1_157	ext/util/command/CommandPass
 c	net/minecraft/class_1_158	net/minecraft/client/MinecraftAppletImplUnknownClass1
 	f	Lnet/minecraft/client/MinecraftApplet;	field_1_987	mcApplet
 	m	(Lnet/minecraft/client/MinecraftApplet;Ljava/awt/Component;Ljava/awt/Canvas;Lnet/minecraft/client/MinecraftApplet;IIZ)V	<init>	
-		p	1	minecraftApplet1	applet1
-		p	4	minecraftApplet4	applet2
+		p	1		applet1
+		p	4		applet2
 	m	(Lnet/minecraft/class_1_587;)V	method_1_528	handleCrash
 		p	1		report
 c	net/minecraft/class_1_159	ext/util/ExtUtils
@@ -1767,16 +1476,6 @@ c	net/minecraft/class_1_163	net/minecraft/client/render/texture/IHttpImageProces
 c	net/minecraft/class_1_164	net/minecraft/block/FarmlandBlock
 	m	(I)V	<init>	
 		p	1		id
-	m	(Lnet/minecraft/class_1_134;III)Z	method_1_922	isUnderCrop
-		p	1		world
-		p	2		x
-		p	3		y
-		p	4		z
-	m	(Lnet/minecraft/class_1_134;III)Z	method_1_923	isNearWater
-		p	1		world
-		p	2		x
-		p	3		y
-		p	4		z
 	m	(Lnet/minecraft/class_1_134;IIILjava/util/Random;)V	method_1_1924	tick
 		p	1		world
 		p	2		x
@@ -1806,8 +1505,17 @@ c	net/minecraft/class_1_164	net/minecraft/block/FarmlandBlock
 		p	3		y
 		p	4		z
 		p	5		entity
+	m	(Lnet/minecraft/class_1_134;III)Z	method_1_922	isUnderCrop
+		p	1		world
+		p	2		x
+		p	3		y
+		p	4		z
+	m	(Lnet/minecraft/class_1_134;III)Z	method_1_923	isNearWater
+		p	1		world
+		p	2		x
+		p	3		y
+		p	4		z
 c	net/minecraft/class_1_165	net/minecraft/client/render/model/entity/ChickenModel
-	f	Lnet/minecraft/class_1_255;	field_1_999	leftLeg
 	f	Lnet/minecraft/class_1_255;	field_1_1000	body
 	f	Lnet/minecraft/class_1_255;	field_1_1001	rightLeg
 	f	Lnet/minecraft/class_1_255;	field_1_1002	beak
@@ -1815,6 +1523,7 @@ c	net/minecraft/class_1_165	net/minecraft/client/render/model/entity/ChickenMode
 	f	Lnet/minecraft/class_1_255;	field_1_1004	leftWing
 	f	Lnet/minecraft/class_1_255;	field_1_1005	head
 	f	Lnet/minecraft/class_1_255;	field_1_1006	waddle
+	f	Lnet/minecraft/class_1_255;	field_1_999	leftLeg
 	m	(FFFFFF)V	method_1_1062	setupAnimation
 		p	1		walkAnimationProgress
 		p	2		walkAnimationSpeed
@@ -1973,13 +1682,13 @@ c	net/minecraft/class_1_180	ext/entity/projectile/EssenceProjectileEntity
 	m	(Lnet/minecraft/class_1_134;Lnet/minecraft/class_1_820;)V	<init>	
 		p	1		world
 		p	2		entity
-	m	(DDDFF)V	method_1_927	setArrowHeading
 	m	(Lnet/minecraft/class_1_592;)V	method_1_1866	writeCustomNbt
 		p	1		nbt
 	m	(Lnet/minecraft/class_1_592;)V	method_1_1876	readCustomNbt
 		p	1		nbt
 	m	(Lnet/minecraft/class_1_365;)V	method_1_1891	onPlayerCollision
 		p	1		player
+	m	(DDDFF)V	method_1_927	setArrowHeading
 c	net/minecraft/class_1_181	net/minecraft/client/network/handler/ClientNetworkHandler
 	f	Ljava/util/Random;	field_1_1049	random
 	f	Lnet/minecraft/class_1_841;	field_1_1052	connection
@@ -1987,14 +1696,6 @@ c	net/minecraft/class_1_181	net/minecraft/client/network/handler/ClientNetworkHa
 	f	Z	field_1_1054	disconnected
 	f	Lnet/minecraft/class_1_252;	field_1_1055	world
 	f	Z	field_1_1056	started
-	m	(Lnet/minecraft/class_1_683;)V	method_1_930	remoteSystemMessageOverlay
-		p	1		packet
-	m	()V	method_1_931	tick
-	m	(Lnet/minecraft/class_1_716;)V	method_1_932	sendPacket
-		p	1		packet
-	m	(Lnet/minecraft/class_1_662;)V	method_1_933	remoteSoundPlay
-		p	1		packet
-	m	()V	method_1_934	disconnect
 	m	(Lnet/minecraft/class_1_706;)V	method_1_2034	handleEntityMove
 		p	1		packet
 	m	(Ljava/lang/String;)V	method_1_2035	onDisconnect
@@ -2045,6 +1746,14 @@ c	net/minecraft/class_1_181	net/minecraft/client/network/handler/ClientNetworkHa
 		p	1		packet
 	m	(Lnet/minecraft/class_1_864;)V	method_1_2064	handleEntityPickup
 		p	1		packet
+	m	(Lnet/minecraft/class_1_683;)V	method_1_930	remoteSystemMessageOverlay
+		p	1		packet
+	m	()V	method_1_931	tick
+	m	(Lnet/minecraft/class_1_716;)V	method_1_932	sendPacket
+		p	1		packet
+	m	(Lnet/minecraft/class_1_662;)V	method_1_933	remoteSoundPlay
+		p	1		packet
+	m	()V	method_1_934	disconnect
 c	net/minecraft/class_1_182	net/minecraft/entity/ai/pathing/PathFinder
 	f	Lnet/minecraft/class_1_594;	field_1_1057	world
 	f	[Lnet/minecraft/class_1_407;	field_1_1058	neighbors
@@ -2102,7 +1811,6 @@ c	net/minecraft/class_1_182	net/minecraft/entity/ai/pathing/PathFinder
 		p	3		range
 c	net/minecraft/class_1_183	net/minecraft/client/render/entity/FallingBlockRenderer
 	f	Lnet/minecraft/class_1_672;	field_1_1061	blockRenderer
-	m	(Lnet/minecraft/class_1_287;DDDFF)V	method_1_944	render
 	m	(Lnet/minecraft/class_1_635;DDDFF)V	method_1_1386	render
 		p	1		entity
 		p	2		dx
@@ -2110,6 +1818,7 @@ c	net/minecraft/class_1_183	net/minecraft/client/render/entity/FallingBlockRende
 		p	6		dz
 		p	8		yaw
 		p	9		tickDelta
+	m	(Lnet/minecraft/class_1_287;DDDFF)V	method_1_944	render
 c	net/minecraft/class_1_184	net/minecraft/block/CactusBlock
 	m	(II)V	<init>	
 		p	1		id
@@ -2157,15 +1866,15 @@ c	net/minecraft/class_1_184	net/minecraft/block/CactusBlock
 c	net/minecraft/class_1_185	net/minecraft/nbt/NbtList
 	f	B	field_1_1062	type
 	f	Ljava/util/List;	field_1_1063	elements
+	m	(Ljava/io/DataOutput;)V	method_1_1265	write
+		p	1		output
+	m	(Ljava/io/DataInput;)V	method_1_1267	read
+		p	1		input
 	m	()I	method_1_945	size
 	m	(I)Lnet/minecraft/class_1_319;	method_1_946	get
 		p	1		index
 	m	(Lnet/minecraft/class_1_319;)V	method_1_947	addElement
 		p	1		element
-	m	(Ljava/io/DataOutput;)V	method_1_1265	write
-		p	1		output
-	m	(Ljava/io/DataInput;)V	method_1_1267	read
-		p	1		input
 c	net/minecraft/class_1_186	net/minecraft/client/entity/particle/ExplosionParticle
 	m	(Lnet/minecraft/class_1_134;DDDDDD)V	<init>	
 		p	1		world
@@ -2186,28 +1895,28 @@ c	net/minecraft/class_1_186	net/minecraft/client/entity/particle/ExplosionPartic
 c	net/minecraft/class_1_187	ext/client/visuals/VisualsNeon
 	f	Lnet/minecraft/class_1_801;	field_1_1064	manager
 	m	(Lnet/minecraft/class_1_801;)V	<init>	
-		p	1	class_1_801	manager
+		p	1		manager
 c	net/minecraft/class_1_188	ext/world/gen/hub/fragment/HubFragment2
 c	net/minecraft/class_1_189	ext/phys/Pos3d
 	f	D	field_1_1065	x
 	f	D	field_1_1066	z
 	f	D	field_1_1067	y
 	m	(DDD)V	<init>	
-		p	1	double1	x
-		p	3	double2	y
-		p	5	double3	z
+		p	1		x
+		p	3		y
+		p	5		z
 	m	(DD)D	method_1_948	horizontalDistanceTo
 c	net/minecraft/class_1_190	ext/client/visuals/VisualsCavestyle
 	f	Lnet/minecraft/class_1_801;	field_1_1068	manager
 	m	(Lnet/minecraft/class_1_801;)V	<init>	
-		p	1	class_1_801	manager
+		p	1		manager
 c	net/minecraft/class_1_191	ext/world/gen/hub/HubGenerator
 	f	Ljava/util/List;	field_1_1069	nxtGen
 	f	Lnet/minecraft/class_1_134;	field_1_1070	target
 	f	Ljava/util/List;	field_1_1071	availFragments
 	f	Ljava/util/List;	field_1_1072	nextGenerationLocations
 	m	(Lnet/minecraft/class_1_134;)V	<init>	
-		p	1	class_1_134	target
+		p	1		target
 	m	(Ljava/util/List;Lnet/minecraft/class_1_290;)Ljava/util/List;	method_1_949	getApplicableFragments
 		p	1		list
 		p	2		xYZv
@@ -2318,7 +2027,7 @@ c	net/minecraft/class_1_197	net/minecraft/util/Int2ObjectHashMap__Node
 	m	()I	method_1_965	getKey
 c	net/minecraft/class_1_198	ext/block/WoodExtBlock
 	m	(I)V	<init>	
-		p	1	integer	id
+		p	1		id
 	m	(Ljava/util/Random;)I	method_1_2315	getBaseDropCount
 		p	1		random
 	m	(I)I	method_1_2333	getSprite
@@ -2379,16 +2088,6 @@ c	net/minecraft/class_1_204	ext/block/GreenstoneTorchExtBlock
 	m	(IIZ)V	<init>	<init>
 		p	1		id
 		p	2		metadata
-	m	(Lnet/minecraft/class_1_134;III)Z	method_1_975	method_1_975
-		p	1		world
-		p	2		x
-		p	3		y
-		p	4		z
-	m	(Lnet/minecraft/class_1_134;IIIZ)Z	method_1_976	method_1_976
-		p	1		world
-		p	2		x
-		p	3		y
-		p	4		z
 	m	(Lnet/minecraft/class_1_594;IIII)Z	method_1_2277	hasSignal
 		p	1		world
 		p	2		x
@@ -2435,15 +2134,25 @@ c	net/minecraft/class_1_204	ext/block/GreenstoneTorchExtBlock
 		p	2		x
 		p	3		y
 		p	4		z
+	m	(Lnet/minecraft/class_1_134;III)Z	method_1_975	method_1_975
+		p	1		world
+		p	2		x
+		p	3		y
+		p	4		z
+	m	(Lnet/minecraft/class_1_134;IIIZ)Z	method_1_976	method_1_976
+		p	1		world
+		p	2		x
+		p	3		y
+		p	4		z
 c	net/minecraft/class_1_205	ext/util/command/CommandMCViewBarrier
 c	net/minecraft/class_1_206	ext/inventory/EssenceClonerInventoryCB
 	f	Lnet/minecraft/class_1_89;	field_1_1115	craftMatrix
 	f	Lnet/minecraft/class_1_294;	field_1_1116	craftResult
 	f	Z	field_1_1117	collectingResults
-	m	(Lnet/minecraft/class_1_365;)V	method_1_977	onCraftGuiClosed
-		p	1		player
 	m	(Lnet/minecraft/class_1_344;)V	method_1_2077	onContentsChanged
 		p	1		inventory
+	m	(Lnet/minecraft/class_1_365;)V	method_1_977	onCraftGuiClosed
+		p	1		player
 c	net/minecraft/class_1_207	ext/newblock/SyntheticEnumVendingMachine2
 c	net/minecraft/class_1_208	net/minecraft/client/entity/mob/player/RemoteClientPlayerEntity
 	f	D	field_1_1120	lerpZ
@@ -2650,6 +2359,23 @@ c	net/minecraft/class_1_216	net/minecraft/item/Item
 	f	Lnet/minecraft/class_1_216;	field_1_1255	FURNACE_MINECART
 	m	(I)V	<init>	
 		p	1		id
+	m	(I)Lnet/minecraft/class_1_216;	method_1_1000	setMaxStackSize
+		p	1		stackSize
+	m	(Lnet/minecraft/class_1_635;)I	method_1_1001	getAttackDamage
+		p	1		target
+	m	(Lnet/minecraft/class_1_263;)I	method_1_1002	getSprite
+		p	1		stack
+	m	(Lnet/minecraft/class_1_263;Lnet/minecraft/class_1_134;Lnet/minecraft/class_1_365;)Lnet/minecraft/class_1_263;	method_1_1003	startUsing
+		p	1		stack
+		p	2		world
+		p	3		player
+	m	(I)Lnet/minecraft/class_1_216;	method_1_1004	setSprite
+		p	1		sprite
+	m	(Ljava/lang/String;)Lnet/minecraft/class_1_216;	method_1_1005	setName
+		p	1		name
+	m	(Lnet/minecraft/class_1_263;Lnet/minecraft/class_1_820;)V	method_1_1007	attack
+		p	1		stack
+		p	2		target
 	m	(Lnet/minecraft/class_1_263;Lnet/minecraft/class_1_365;Lnet/minecraft/class_1_134;IIII)Z	method_1_990	useOn
 		p	1		stack
 		p	2		player
@@ -2675,23 +2401,6 @@ c	net/minecraft/class_1_216	net/minecraft/item/Item
 	m	()Z	method_1_997	isHandheld
 	m	()I	method_1_998	getMaxDamage
 	m	()I	method_1_999	getMaxStackSize
-	m	(I)Lnet/minecraft/class_1_216;	method_1_1000	setMaxStackSize
-		p	1		stackSize
-	m	(Lnet/minecraft/class_1_635;)I	method_1_1001	getAttackDamage
-		p	1		target
-	m	(Lnet/minecraft/class_1_263;)I	method_1_1002	getSprite
-		p	1		stack
-	m	(Lnet/minecraft/class_1_263;Lnet/minecraft/class_1_134;Lnet/minecraft/class_1_365;)Lnet/minecraft/class_1_263;	method_1_1003	startUsing
-		p	1		stack
-		p	2		world
-		p	3		player
-	m	(I)Lnet/minecraft/class_1_216;	method_1_1004	setSprite
-		p	1		sprite
-	m	(Ljava/lang/String;)Lnet/minecraft/class_1_216;	method_1_1005	setName
-		p	1		name
-	m	(Lnet/minecraft/class_1_263;Lnet/minecraft/class_1_820;)V	method_1_1007	attack
-		p	1		stack
-		p	2		target
 c	net/minecraft/class_1_217	ext/modloader/ModLoader
 	f	I	field_1_1256	itemSpriteIndex
 	f	[Z	field_1_1257	usedTerrainSprites
@@ -3036,7 +2745,7 @@ c	net/minecraft/class_1_235	net/minecraft/world/gen/noise/ImprovedNoise
 		p	13		scaleY
 		p	15		scaleZ
 		p	17		noiseScale
-c	net/minecraft/class_1_236	net/minecraft/client/render/model/Model
+c	net/minecraft/class_1_236	net/minecraft/client/render/model/AbstractModel
 	f	Z	field_1_1373	riding
 	f	F	field_1_1374	attackAnimationProgress
 	m	(FFFFFF)V	method_1_1062	setupAnimation
@@ -3201,16 +2910,6 @@ c	net/minecraft/class_1_244	net/minecraft/world/gen/feature/LargeOakTreeFeature
 		c	Base and tip coordinates for each branch in the tree. The base of a branch is\nplaced at some height on the trunk, so the base x- and z-coordinates match\nthose of the trunk, and do not need to be stored. The remaining coordinates\nare stored in int arrays of length 4:\n\n<br> {\n<br> &nbsp; tip x-coordinate,\n<br> &nbsp; tip y-coordinate,\n<br> &nbsp; tip z-coordinate,\n<br> &nbsp; base y-coordinate\n<br> }
 	f	[B	field_1_1426	MINOR_AXES
 		c	Given a branch's major axis {@code a} this array stores that branch's minor\naxes at indices {@code a} and {@code a + 3}.\n\n<p>\nA branch's major axis is the axis along which it has the greatest length.\n\n<p>\nThe axes are as follows:\n<br> 0: x\n<br> 1: y\n<br> 2: z
-	m	(Lnet/minecraft/class_1_134;Ljava/util/Random;III)Z	method_1_888	place
-		p	1		world
-		p	2		random
-		p	3		x
-		p	4		y
-		p	5		z
-	m	(DDD)V	method_1_889	prepare
-		p	1		d0
-		p	3		d1
-		p	5		d2
 	m	(I)F	method_1_1077	getTreeShape
 		c	Returns the shape of the tree at the given height. The shape controls the\nsize of branches at that height.
 		p	1		height
@@ -3247,18 +2946,33 @@ c	net/minecraft/class_1_244	net/minecraft/world/gen/feature/LargeOakTreeFeature
 		p	4		shape
 		p	5		majorAxis
 		p	6		clusterBlock
-c	net/minecraft/class_1_245	ext/client/render/model/EntityModelUnknownClass2
+	m	(Lnet/minecraft/class_1_134;Ljava/util/Random;III)Z	method_1_888	place
+		p	1		world
+		p	2		random
+		p	3		x
+		p	4		y
+		p	5		z
+	m	(DDD)V	method_1_889	prepare
+		p	1		d0
+		p	3		d1
+		p	5		d2
+c	net/minecraft/class_1_245	ext/client/render/model/ObserverModel
+	f	Lnet/minecraft/class_1_539;	field_1_1428	LAYER_LOCATION
 	f	Lnet/minecraft/class_1_349;	field_1_1429	model
 	m	(Lnet/minecraft/class_1_349;)V	<init>	
 		p	1		model
+	m	(Lnet/minecraft/class_1_635;FFFFF)V	method_1_1093	method_1_2206
+	m	()Lnet/minecraft/class_1_334;	method_1_1094	createBodyLayer
+	m	(Ljava/lang/Object;FFFFF)V	method_1_2206	method_1_2206
+	m	(Lnet/minecraft/class_1_635;FFFFF)V	method_1_2206	method_1_2206
 c	net/minecraft/class_1_246	ext/world/gen/ChunkProviderPopulateOperation
 	f	I	field_1_1430	y
 	f	I	field_1_1431	x
 	f	Lnet/minecraft/class_1_641;	field_1_1432	caller
 	f	Lnet/minecraft/class_1_602;	field_1_1433	a
 	m	(Lnet/minecraft/class_1_641;Lnet/minecraft/class_1_602;II)V	<init>	
-		p	3	integer3	x
-		p	4	integer4	y
+		p	3		x
+		p	4		y
 c	net/minecraft/class_1_247	net/minecraft/client/gui/screen/DeathScreen
 	m	(CI)V	method_1_1474	keyPressed
 		p	1		chr
@@ -3325,6 +3039,29 @@ c	net/minecraft/class_1_252	net/minecraft/client/world/MultiplayerWorld
 	f	Ljava/util/LinkedList;	field_1_1442	blockResets
 	m	(Lnet/minecraft/class_1_181;)V	<init>	
 		p	1		networkHandler
+	m	(ILnet/minecraft/class_1_635;)V	method_1_1096	forceEntity
+		p	1		networkId
+		p	2		entity
+	m	(I)Lnet/minecraft/class_1_635;	method_1_1097	removeEntity
+		p	1		networkId
+	m	(IIIII)Z	method_1_1099	setBlockWithMetadataFromPacket
+		p	1		x
+		p	2		y
+		p	3		z
+		p	4		block
+		p	5		metadata
+	m	(I)Lnet/minecraft/class_1_635;	method_1_1100	getEntity
+		p	1		networkId
+	m	(IIZ[F)V	method_1_1102	
+		p	1		chunkX
+		p	2		chunkZ
+	m	(IIIIII)V	method_1_1103	clearBlockResets
+		p	1		minX
+		p	2		minY
+		p	3		minZ
+		p	4		maxX
+		p	5		maxY
+		p	6		maxZ
 	m	(IIILnet/minecraft/class_1_544;)V	method_1_769	notifyBlockEntityChanged
 		p	1		x
 		p	2		y
@@ -3363,29 +3100,6 @@ c	net/minecraft/class_1_252	net/minecraft/client/world/MultiplayerWorld
 		p	1		entity
 	m	(Lnet/minecraft/class_1_635;)V	method_1_835	notifyEntityAdded
 		p	1		entity
-	m	(ILnet/minecraft/class_1_635;)V	method_1_1096	forceEntity
-		p	1		networkId
-		p	2		entity
-	m	(I)Lnet/minecraft/class_1_635;	method_1_1097	removeEntity
-		p	1		networkId
-	m	(IIIII)Z	method_1_1099	setBlockWithMetadataFromPacket
-		p	1		x
-		p	2		y
-		p	3		z
-		p	4		block
-		p	5		metadata
-	m	(I)Lnet/minecraft/class_1_635;	method_1_1100	getEntity
-		p	1		networkId
-	m	(IIZ[F)V	method_1_1102	
-		p	1		chunkX
-		p	2		chunkZ
-	m	(IIIIII)V	method_1_1103	clearBlockResets
-		p	1		minX
-		p	2		minY
-		p	3		minZ
-		p	4		maxX
-		p	5		maxY
-		p	6		maxZ
 c	net/minecraft/class_1_253	ext/newblock/HighwoodDoorBlock
 	m	(II)V	<init>	
 		p	1		id
@@ -3396,7 +3110,7 @@ c	net/minecraft/class_1_253	ext/newblock/HighwoodDoorBlock
 c	net/minecraft/class_1_254	ext/block/FenceExtBlock
 	m	(II)V	<init>	<init>
 		p	1		id
-		p	2	integer2	metadata
+		p	2		metadata
 	m	(Lnet/minecraft/class_1_134;III)Z	method_1_2290	canBePlaced
 		p	1		world
 		p	2		x
@@ -3450,14 +3164,15 @@ c	net/minecraft/class_1_256	ext/client/visuals/VisualsPack
 	f	Lnet/minecraft/class_1_546;	field_1_1461	options
 	f	Ljava/lang/String;	field_1_1462	descriptionLine1
 	m	(Lnet/minecraft/client/Minecraft;)V	method_1_1112	readPackInfo
-		p	1	minecraft	minecraft
+		p	1		minecraft
 	m	()V	method_1_1113	openPackFile
 	m	()V	method_1_1114	closePackFile
 	m	(Ljava/lang/String;)Ljava/io/InputStream;	method_1_1115	getResourceAsStream
+		p	1	string	resource
 	m	(Lnet/minecraft/client/Minecraft;)V	method_1_1116	deleteThumbnail
-		p	1	minecraft	minecraft
+		p	1		minecraft
 	m	(Lnet/minecraft/client/Minecraft;)V	method_1_1117	bindThumbnail
-		p	1	minecraft	minecraft
+		p	1		minecraft
 c	net/minecraft/class_1_257	net/minecraft/client/gui/screen/inventory/menu/ChestScreen
 	f	Lnet/minecraft/class_1_344;	field_1_1463	inventory
 	f	Lnet/minecraft/class_1_344;	field_1_1464	playerInventory
@@ -3599,17 +3314,17 @@ c	net/minecraft/class_1_266	net/minecraft/item/ToolItem
 	f	I	field_1_1475	tier
 	f	I	field_1_1476	attackDamage
 	f	F	field_1_1477	miningSpeed
+	m	(Lnet/minecraft/class_1_635;)I	method_1_1001	getAttackDamage
+		p	1		target
+	m	(Lnet/minecraft/class_1_263;Lnet/minecraft/class_1_820;)V	method_1_1007	attack
+		p	1		stack
+		p	2		target
 	m	(Lnet/minecraft/class_1_263;IIII)V	method_1_994	mineBlock
 		p	1		stack
 		p	2		x
 		p	3		y
 		p	4		z
 		p	5		face
-	m	(Lnet/minecraft/class_1_635;)I	method_1_1001	getAttackDamage
-		p	1		target
-	m	(Lnet/minecraft/class_1_263;Lnet/minecraft/class_1_820;)V	method_1_1007	attack
-		p	1		stack
-		p	2		target
 c	net/minecraft/class_1_267	net/minecraft/world/HitResult
 	f	Lnet/minecraft/class_1_112;	field_1_1478	facePos
 		c	The hit's precise position on the face of the block or entity.
@@ -3793,7 +3508,7 @@ c	net/minecraft/class_1_274	net/minecraft/client/render/GameRenderer
 	m	(F)F	method_1_1176	getFov
 		p	1		tickDelta
 	m	(F)V	method_1_1177	rain
-		p	1	float1	tickDelta
+		p	1		tickDelta
 	m	()V	method_1_1178	tick
 	m	(F)V	method_1_1179	applyViewBobbing
 		p	1		tickDelta
@@ -3828,11 +3543,22 @@ c	net/minecraft/class_1_276	ext/world/NamedLocation
 	f	I	field_1_1545	bx2
 	f	I	field_1_1546	bx1
 	f	I	field_1_1547	by1
+	f	Ljava/lang/String;	field_1_1548	name
 	f	Z	field_1_1549	p2Invalid
+	m	(IIIIIILjava/lang/String;)V	<init>	<init>
+		p	1	integer1	bx1
+		p	2	integer2	by1
+		p	3	integer3	bz1
+		p	4	integer4	bx2
+		p	5	integer5	by2
+		p	6	integer6	bz2
+		p	7	string	name
 	m	(IIILjava/lang/String;)V	<init>	<init>
 		p	1		x
 		p	2		y
 		p	3		z
+		p	4	string	name
+	m	()Lnet/minecraft/class_1_189;	method_1_1185	toPos3d
 c	net/minecraft/class_1_277	net/minecraft/client/render/texture/TextureManager
 	f	Ljava/util/List;	field_1_1550	dynamicTextures
 	f	Lnet/minecraft/class_1_796;	field_1_1551	imageHolder
@@ -3976,13 +3702,13 @@ c	net/minecraft/class_1_287	net/minecraft/entity/FallingBlockEntity
 		p	1		nbt
 c	net/minecraft/class_1_288	net/minecraft/client/render/block/entity/SignRenderer
 	f	Lnet/minecraft/class_1_654;	field_1_1575	model
+	m	(Lnet/minecraft/class_1_169;DDDF)V	method_1_1213	render
 	m	(Lnet/minecraft/class_1_544;DDDF)V	method_1_886	render
 		p	1		blockEntity
 		p	2		dx
 		p	4		dy
 		p	6		dz
 		p	8		tickDelta
-	m	(Lnet/minecraft/class_1_169;DDDF)V	method_1_1213	render
 c	net/minecraft/class_1_289	net/minecraft/item/BucketItem
 	f	I	field_1_1576	liquid
 	m	(II)V	<init>	
@@ -4013,6 +3739,7 @@ c	net/minecraft/class_1_290	ext/phys/XYZv
 		p	1		xYZv
 	m	(Ljava/io/DataInputStream;)Lnet/minecraft/class_1_290;	method_1_1216	readValuesFromStream
 		p	0		inputStream
+	m	()Lnet/minecraft/class_1_189;	method_1_1217	toPos3d
 	m	(Lnet/minecraft/class_1_290;)Z	method_1_1218	
 		p	1		xYZv
 	m	(JJJ)Lnet/minecraft/class_1_290;	method_1_1219	add
@@ -4022,11 +3749,11 @@ c	net/minecraft/class_1_290	ext/phys/XYZv
 	m	(Lnet/minecraft/class_1_749;)Lnet/minecraft/class_1_290;	method_1_1220	dir
 		p	1		dir
 	m	(Lnet/minecraft/class_1_592;Ljava/lang/String;)Lnet/minecraft/class_1_290;	method_1_1221	getSavedValues
-		p	0	class_1_592	nbt
+		p	0		nbt
 	m	(Lnet/minecraft/class_1_749;)Lnet/minecraft/class_1_290;	method_1_1222	rotateAroundXP
 		p	1		dir
 	m	(Lnet/minecraft/class_1_592;Ljava/lang/String;)V	method_1_1223	saveValues
-		p	1	class_1_592	nbt
+		p	1		nbt
 c	net/minecraft/class_1_291	ext/newblock/GlowingFlowerInfusedBlock
 	m	(IIII)V	<init>	
 		p	1		id
@@ -4167,8 +3894,8 @@ c	net/minecraft/class_1_303	ext/client/render/GiantBossRenderer
 		p	2		scale
 c	net/minecraft/class_1_304	ext/block/MineralExtBlock
 	m	(II)V	<init>	
-		p	1	integer1	id
-		p	2	integer2	sprite
+		p	1		id
+		p	2		sprite
 	m	(I)I	method_1_2333	getSprite
 		p	1		face
 c	net/minecraft/class_1_305	net/minecraft/world/LightUpdate
@@ -4257,15 +3984,15 @@ c	net/minecraft/class_1_308	ext/util/demo/DemoFrame
 	f	D	field_1_1615	limbSwing
 	f	D	field_1_1616	bodyYaw
 	m	(JDDDDDDDD)V	<init>	
-		p	1	long1	time
-		p	3	double2	x
-		p	5	double3	y
-		p	7	double4	z
-		p	9	double5	pitch
-		p	11	double6	yaw
-		p	13	double7	bodyYaw
-		p	15	double8	limbSwing
-		p	17	double9	limbYaw
+		p	1		time
+		p	3		x
+		p	5		y
+		p	7		z
+		p	9		pitch
+		p	11		yaw
+		p	13		bodyYaw
+		p	15		limbSwing
+		p	17		limbYaw
 c	net/minecraft/class_1_309	ext/world/freerun/AeraPortal
 	f	Lnet/minecraft/class_1_290;	field_1_1617	srcMin
 	f	Lnet/minecraft/class_1_290;	field_1_1618	dstMin
@@ -4273,18 +4000,19 @@ c	net/minecraft/class_1_309	ext/world/freerun/AeraPortal
 	f	Lnet/minecraft/class_1_290;	field_1_1620	dstMax
 	f	Lnet/minecraft/class_1_290;	field_1_1621	srcMax
 	m	(Ljava/lang/String;Lnet/minecraft/class_1_290;Lnet/minecraft/class_1_290;Lnet/minecraft/class_1_290;Lnet/minecraft/class_1_290;)V	<init>	
-		p	1	string	name
-		p	2	class_1_2902	srcMin
-		p	3	class_1_2903	srcMax
-		p	4	class_1_2904	dstMin
-		p	5	class_1_2905	dstMax
+		p	1		name
+		p	2		srcMin
+		p	3		srcMax
+		p	4		dstMin
+		p	5		dstMax
 	m	(Lnet/minecraft/class_1_365;)Lnet/minecraft/class_1_189;	method_1_1241	mapPosition
 		p	1		player
 	m	()Lnet/minecraft/class_1_592;	method_1_1242	writeToNBT
 	m	(Lnet/minecraft/class_1_365;)V	method_1_1243	teleport
 		p	1		player
 	m	(Lnet/minecraft/class_1_592;Ljava/lang/String;)Lnet/minecraft/class_1_309;	method_1_1244	readFromNBT
-		p	0	class_1_592	nbt
+		p	0		nbt
+		p	1	string	name
 	m	(Lnet/minecraft/class_1_365;)Z	method_1_1245	contains
 		p	1		player
 c	net/minecraft/class_1_310	ext/newblock/GlowingCubeBlock
@@ -4358,8 +4086,9 @@ c	net/minecraft/class_1_314	ext/client/visuals/VisualsReader
 	f	Ljava/util/zip/ZipFile;	field_1_1630	zipFile
 	f	Ljava/io/File;	field_1_1631	packFile
 	m	(Ljava/io/File;)V	<init>	
-		p	1	file	packFile
+		p	1		packFile
 	m	(Ljava/lang/String;)Ljava/lang/String;	method_1_1247	clampDescriptionLine
+		p	1	string	description
 c	net/minecraft/class_1_315	net/minecraft/util/Int2ObjectHashMap
 	f	F	field_1_1632	loadFactor
 	f	[Lnet/minecraft/class_1_197;	field_1_1633	nodes
@@ -4490,6 +4219,8 @@ c	net/minecraft/class_1_323	net/minecraft/client/render/world/DistanceChunkSorte
 	m	(Ljava/lang/Object;Ljava/lang/Object;)I	compare	compare
 		p	1		chunk1
 		p	2		chunk2
+	m	(Lnet/minecraft/class_1_395;Lnet/minecraft/class_1_395;)I	compare	compare
+	m	(Lnet/minecraft/class_1_395;Lnet/minecraft/class_1_395;)I	method_1_1269	compare
 	m	(Lnet/minecraft/class_1_395;Lnet/minecraft/class_1_395;)I	method_1_1270	compareImpl
 		p	1		chunk1
 		p	2		chunk2
@@ -4662,6 +4393,7 @@ c	net/minecraft/class_1_333	ext/client/InputHandler
 	c	The minecraft referencer every call to Minecraft in this fucking mod is ran through this class
 	f	F	field_1_1670	lastRotX
 	f	D	field_1_1671	lastY
+	f	Lnet/minecraft/class_1_686;	field_1_1672	demoRecorder
 	f	Z	field_1_1673	lastL1Press
 	f	Z	field_1_1674	lastL2Press
 	f	D	field_1_1675	lastX
@@ -4677,6 +4409,8 @@ c	net/minecraft/class_1_333	ext/client/InputHandler
 	f	Lnet/minecraft/class_1_191;	field_1_1685	hubGenerator
 	f	Z	field_1_1686	lastR2Press
 	f	Z	field_1_1687	KBEventKeyState
+	f	Z	field_1_1688	pendingWarp
+	f	Lnet/minecraft/class_1_309;	field_1_1689	portal
 	f	I	field_1_1690	eventDWheel
 	f	I	field_1_1692	lookSens
 	f	Lnet/minecraft/client/Minecraft;	field_1_1694	minecraft
@@ -4694,17 +4428,19 @@ c	net/minecraft/class_1_333	ext/client/InputHandler
 	m	()I	method_1_1276	getEventButton
 	m	()V	method_1_1277	inputL2
 	m	()V	method_1_1278	inputL1
+	m	()V	method_1_1279	openItemPallet
 	m	(F)V	method_1_1280	inputPOV
 		p	0		pov
 	m	()V	method_1_1281	inputR2
 	m	(I)Z	method_1_1282	inputMouseAction
+	m	()V	method_1_1283	handleConsoleKey
 	m	()V	method_1_1284	KBEventInject
 	m	()Z	method_1_1285	getKBEventKeyState
 	m	()V	method_1_1286	inputR1
 	m	()I	method_1_1287	getEventX
 	m	(I)Z	method_1_1288	isKeyDown
 	m	(Lnet/minecraft/client/Minecraft;)V	method_1_1289	initialize
-		p	0	minecraft	minecraft
+		p	0		minecraft
 	m	()V	method_1_1290	updateAxis3
 	m	()I	method_1_1291	getDWheel
 	m	()I	method_1_1292	getEventY
@@ -4715,6 +4451,7 @@ c	net/minecraft/class_1_333	ext/client/InputHandler
 	m	()V	method_1_1298	inputDebug
 	m	()V	method_1_1299	inputLongJump
 	m	(DD)D	method_1_1300	angleFromXY
+	m	()V	method_1_1301	warp
 	m	()V	method_1_1302	inputA
 	m	()V	method_1_1303	inputDash
 	m	()V	method_1_1304	inputOpenMinimap
@@ -4845,10 +4582,14 @@ c	net/minecraft/class_1_342	ext/block/GreenstoneWireExtBlock
 		p	3		y
 		p	4		z
 c	net/minecraft/class_1_343	ext/client/render/model/SquidModel
+	f	Lnet/minecraft/class_1_539;	field_1_1713	LAYER_LOCATION
 	f	Lnet/minecraft/class_1_349;	field_1_1714	bb_main
 	m	(Lnet/minecraft/class_1_349;)V	<init>	
 		p	1		model
+	m	(Lnet/minecraft/class_1_635;FFFFF)V	method_1_1315	method_1_2206
 	m	()Lnet/minecraft/class_1_334;	method_1_1316	createBodyLayer
+	m	(Ljava/lang/Object;FFFFF)V	method_1_2206	method_1_2206
+	m	(Lnet/minecraft/class_1_635;FFFFF)V	method_1_2206	method_1_2206
 c	net/minecraft/class_1_344	net/minecraft/inventory/IInventory
 	m	()Ljava/lang/String;	method_1_1317	getInventoryName
 	m	(II)Lnet/minecraft/class_1_263;	method_1_1318	removeItem
@@ -4863,6 +4604,7 @@ c	net/minecraft/class_1_344	net/minecraft/inventory/IInventory
 	m	()I	method_1_1322	getSize
 	m	()V	method_1_1323	Dirty
 c	net/minecraft/class_1_345	net/minecraft/entity/mob/monster/ZombieEntity
+	f	Lnet/minecraft/class_1_189;	field_1_1716	spawnPoint
 	m	(Lnet/minecraft/class_1_134;)V	<init>	
 		p	1		world
 	m	(Lnet/minecraft/class_1_635;I)Z	method_1_1851	takeDamage
@@ -4876,8 +4618,9 @@ c	net/minecraft/class_1_346	ext/newblock/WireframeBlock2
 		p	1		id
 		p	2		sprite
 		p	3		material
-	m	(Lnet/minecraft/class_1_141;Lnet/minecraft/class_1_290;)V	method_1_1325	method_1_1325
+	m	(Lnet/minecraft/class_1_141;Lnet/minecraft/class_1_290;)V	method_1_1325	clearBarrier
 		p	1		world
+		p	2		barrierPos
 	m	(Lnet/minecraft/class_1_134;IIILnet/minecraft/class_1_635;Lnet/minecraft/class_1_112;)V	method_1_2318	applyMaterialDrag
 		p	1		world
 		p	2		x
@@ -5025,8 +4768,8 @@ c	net/minecraft/class_1_360	net/minecraft/client/WindowListenerThread
 	f	Ljava/lang/Thread;	field_1_1747	thread
 	f	Lnet/minecraft/client/Minecraft;	field_1_1748	minecraft
 	m	(Lnet/minecraft/client/Minecraft;Ljava/lang/Thread;)V	<init>	
-		p	1	minecraft	minecraft
-		p	2	thread	thread
+		p	1		minecraft
+		p	2		thread
 	m	(Ljava/awt/event/WindowEvent;)V	windowClosing	windowClosing
 		p	1		windowEvent
 c	net/minecraft/class_1_361	ext/newitem/FlamebergeItem
@@ -5048,7 +4791,7 @@ c	net/minecraft/class_1_362	ext/util/command/CommandUnBind
 c	net/minecraft/class_1_363	ext/client/visuals/VisualsLettering
 	f	Lnet/minecraft/class_1_801;	field_1_1751	manager
 	m	(Lnet/minecraft/class_1_801;)V	<init>	
-		p	1	class_1_801	manager
+		p	1		manager
 c	net/minecraft/class_1_364	net/minecraft/block/FlowingLiquidBlock
 	f	[Z	field_1_1752	spread
 		c	For each direction, whether this liquid should spread in that direction.
@@ -5176,8 +4919,6 @@ c	net/minecraft/class_1_368	net/minecraft/client/render/texture/SkinImageProcess
 	f	[I	field_1_1773	data
 	f	I	field_1_1774	width
 	f	I	field_1_1775	height
-	m	(Ljava/awt/image/BufferedImage;)Ljava/awt/image/BufferedImage;	method_1_921	process
-		p	1		image
 	m	(IIII)Z	method_1_1377	hasTransperancy
 		p	1		u1
 		p	2		v1
@@ -5193,6 +4934,8 @@ c	net/minecraft/class_1_368	net/minecraft/client/render/texture/SkinImageProcess
 		p	2		v1
 		p	3		u2
 		p	4		v2
+	m	(Ljava/awt/image/BufferedImage;)Ljava/awt/image/BufferedImage;	method_1_921	process
+		p	1		image
 c	net/minecraft/class_1_369	ext/util/command/CommandBlockInfo
 c	net/minecraft/class_1_370	net/minecraft/client/gui/screen/inventory/menu/SurvivalInventoryScreen
 	f	Lnet/minecraft/class_1_522;	field_1_1777	menu
@@ -5239,12 +4982,17 @@ c	net/minecraft/class_1_373	ext/newblock/MyconCapBlock
 		p	3		y
 		p	4		z
 c	net/minecraft/class_1_374	ext/client/entity/player/ClientPlayerZombieModeEntity
+	f	I	field_1_1781	idleTicks
+	f	[Lnet/minecraft/class_1_276;	field_1_1782	checkpoints
 	f	Lnet/minecraft/class_1_141;	field_1_1783	zmWorld
+	f	Lnet/minecraft/class_1_861;	field_1_1784	pendingZMBlock
+	f	Lnet/minecraft/class_1_290;	field_1_1785	pendingZMBlockPos
 	f	Lnet/minecraft/class_1_451;	field_1_1786	vendingMachine
+	f	I	field_1_1788	respawnTimer
 	m	(Lnet/minecraft/client/Minecraft;Lnet/minecraft/class_1_141;Lnet/minecraft/class_1_446;)V	<init>	
-		p	1	minecraft	minecraft
-		p	2	class_1_141	world
-		p	3	class_1_446	session
+		p	1		minecraft
+		p	2		world
+		p	3		session
 	m	(Lnet/minecraft/class_1_169;)V	method_1_1365	openSignEditor
 		p	1		sign
 	m	(Lnet/minecraft/class_1_344;)V	method_1_1367	openChestMenu
@@ -5252,6 +5000,7 @@ c	net/minecraft/class_1_374	ext/client/entity/player/ClientPlayerZombieModeEntit
 	m	(Lnet/minecraft/class_1_526;)V	method_1_1375	openFurnaceMenu
 		p	1		furnace
 	m	()V	method_1_1380	quickRevive
+	m	()V	method_1_1381	completeZMBlock
 	m	(Lnet/minecraft/class_1_635;I)Z	method_1_1851	takeDamage
 		p	1		source
 		p	2		amount
@@ -5309,6 +5058,8 @@ c	net/minecraft/class_1_379	net/minecraft/client/render/world/DirtyChunkSorter
 	m	(Ljava/lang/Object;Ljava/lang/Object;)I	compare	compare
 		p	1		chunk1
 		p	2		chunk2
+	m	(Lnet/minecraft/class_1_395;Lnet/minecraft/class_1_395;)I	compare	compare
+	m	(Lnet/minecraft/class_1_395;Lnet/minecraft/class_1_395;)I	method_1_1382	compare
 	m	(Lnet/minecraft/class_1_395;Lnet/minecraft/class_1_395;)I	method_1_1383	compareImpl
 		p	1		chunk1
 		p	2		chunk2
@@ -5327,8 +5078,8 @@ c	net/minecraft/class_1_380	ext/network/EncOutputStream
 		p	1		outputStream
 	m	()V	close	close
 	m	()V	method_1_1384	checkNewLine
-	m	([BII)V	write	write
 	m	(I)V	write	write
+	m	([BII)V	write	write
 c	net/minecraft/class_1_381	ext/newblock/EmptyBookshelfBlock
 	m	(II)V	<init>	
 		p	1		id
@@ -5399,7 +5150,7 @@ c	net/minecraft/class_1_383	net/minecraft/network/packet/Packet13PlayerMovePosit
 c	net/minecraft/class_1_384	ext/block/ClayExtBlock
 	m	(II)V	<init>	<init>
 		p	1		id
-		p	2	integer2	metadata
+		p	2		metadata
 	m	(Ljava/util/Random;)I	method_1_2315	getBaseDropCount
 		p	1		random
 	m	(ILjava/util/Random;)I	method_1_2337	getDropItem
@@ -5543,6 +5294,7 @@ c	net/minecraft/class_1_392	ext/emptyclasses/EmptyClass2
 c	net/minecraft/class_1_393	ext/world/gen/hub/HubWorld
 	m	(Ljava/io/File;J)V	<init>	
 		p	2		seed
+	m	(Lnet/minecraft/class_1_393;IIILnet/minecraft/class_1_874;)Z	method_1_1409	placeHubDoor
 	m	(Lnet/minecraft/class_1_365;)V	method_1_810	loadPlayer
 		p	1		player
 	m	(Ljava/io/File;)Lnet/minecraft/class_1_602;	method_1_819	createChunkCache
@@ -5550,7 +5302,6 @@ c	net/minecraft/class_1_393	ext/world/gen/hub/HubWorld
 	m	(II)Z	method_1_848	isValidSpawnPoint
 		p	1		x
 		p	2		z
-	m	(Lnet/minecraft/class_1_393;IIILnet/minecraft/class_1_874;)Z	method_1_1409	placeHubDoor
 c	net/minecraft/class_1_394	net/minecraft/nbt/NbtByte
 	f	B	field_1_1830	value
 	m	(B)V	<init>	
@@ -5834,7 +5585,7 @@ c	net/minecraft/class_1_412	ext/world/biome/BuiltinBiomeGenerator
 c	net/minecraft/class_1_413	ext/client/gui/overlay/PaintingTitleOverlay
 	f	Lnet/minecraft/client/Minecraft;	field_1_1883	minecraft
 	m	(Lnet/minecraft/client/Minecraft;)V	<init>	
-		p	1	minecraft	minecraft
+		p	1		minecraft
 	m	(Lnet/minecraft/class_1_699;II)V	method_1_1426	renderOverlay
 		p	1		gameGui
 		p	2		n
@@ -5859,6 +5610,8 @@ c	net/minecraft/class_1_415	ext/world/zm/WorldZMSpawnComparator
 	m	(Ljava/lang/Object;Ljava/lang/Object;)I	compare	compare
 		p	1		worldSpawn1
 		p	2		worldSpawn2
+	m	(Lnet/minecraft/class_1_863;Lnet/minecraft/class_1_863;)I	compare	compare
+	m	(Lnet/minecraft/class_1_863;Lnet/minecraft/class_1_863;)I	method_1_1428	compare
 c	net/minecraft/class_1_416	ext/util/ResourceLocation
 c	net/minecraft/class_1_417	ext/world/biome/BiomeFlatProvider
 c	net/minecraft/class_1_418	ext/world/gen/cities/v2/CitiesV2Generator
@@ -6103,9 +5856,9 @@ c	net/minecraft/class_1_428	ext/client/gui/ImageHandler
 	f	Lnet/minecraft/client/Minecraft;	field_1_1928	minecraft
 	f	F	field_1_1929	fadeDuration
 	m	(Lnet/minecraft/client/Minecraft;Ljava/lang/String;F)V	<init>	
-		p	1	minecraft	minecraft
-		p	2	string	imagePath
-		p	3	float3	fadeDuration
+		p	1		minecraft
+		p	2		imagePath
+		p	3		fadeDuration
 	m	(II)V	method_1_1445	draw
 	m	(Ljava/lang/String;)V	method_1_1446	show
 		p	1		imagePath
@@ -6152,14 +5905,14 @@ c	net/minecraft/class_1_433	ext/network/rnet/RecruitmentServerThread
 	m	()V	run	run
 c	net/minecraft/class_1_434	net/minecraft/client/render/block/entity/MobSpawnerRenderer
 	f	Ljava/util/Map;	field_1_1940	models
+	m	(Lnet/minecraft/class_1_652;DDDF)V	method_1_1452	render
+		p	1		x
 	m	(Lnet/minecraft/class_1_544;DDDF)V	method_1_886	render
 		p	1		blockEntity
 		p	2		dx
 		p	4		dy
 		p	6		dz
 		p	8		tickDelta
-	m	(Lnet/minecraft/class_1_652;DDDF)V	method_1_1452	render
-		p	1		x
 c	net/minecraft/class_1_435	net/minecraft/client/TimerHackThread
 	m	()V	run	run
 c	net/minecraft/class_1_436	net/minecraft/block/WheatBlock
@@ -6440,8 +6193,16 @@ c	net/minecraft/class_1_451	ext/inventory/InventoryVendingMachine
 	f	Z	field_1_1993	hasArmorPowerup
 	f	Z	field_1_1994	hasQuickRevivePowerup
 	f	Z	field_1_1996	hasDashPowerup
+	f	J	field_1_1997	points
 	m	(Lnet/minecraft/class_1_365;)V	<init>	
 		p	1		player
+	m	(Lnet/minecraft/class_1_421;)Z	method_1_1511	getUpgrade
+		p	1		vendingMachineEnum
+	m	(I)Z	method_1_1512	getUpgrade
+		p	1		id
+	m	()J	method_1_1513	getPoints
+	m	(J)Z	method_1_1514	givePoints
+		p	1		points
 	m	(Lnet/minecraft/class_1_263;)Z	method_1_729	addItem
 		p	1		item
 	m	(IZ)V	method_1_735	selectSlot
@@ -6449,11 +6210,6 @@ c	net/minecraft/class_1_451	ext/inventory/InventoryVendingMachine
 		p	2		creative
 	m	(I)V	method_1_738	scrollInHotbar
 		p	1		amount
-	m	(Lnet/minecraft/class_1_421;)Z	method_1_1511	getUpgrade
-		p	1		vendingMachineEnum
-	m	(I)Z	method_1_1512	getUpgrade
-	m	(J)Z	method_1_1514	givePoints
-		p	1		points
 c	net/minecraft/class_1_452	ext/block/LeavesTypeExtBlock
 	m	(IILnet/minecraft/class_1_243;Z)V	<init>	
 		p	1		id
@@ -6761,15 +6517,21 @@ c	net/minecraft/class_1_466	ext/client/DownloadResourcesThreadUnknownClass1
 	f	Lnet/minecraft/class_1_799;	field_1_2178	resourceDownloader
 	m	(Lnet/minecraft/class_1_799;)V	<init>	
 		p	1		resourceDownloader
+	m	(Ljava/nio/file/Path;Ljava/io/IOException;)Ljava/nio/file/FileVisitResult;	method_1_1521	visitFileFailed
+	m	(Ljava/nio/file/Path;Ljava/nio/file/attribute/BasicFileAttributes;)Ljava/nio/file/FileVisitResult;	method_1_1522	visitFile
+	m	(Ljava/nio/file/Path;Ljava/io/IOException;)Ljava/nio/file/FileVisitResult;	method_1_1523	postVisitDirectory
 	m	(Ljava/lang/Object;Ljava/io/IOException;)Ljava/nio/file/FileVisitResult;	postVisitDirectory	postVisitDirectory
 		p	1		filePath
 		p	2		iOException
+	m	(Ljava/nio/file/Path;Ljava/io/IOException;)Ljava/nio/file/FileVisitResult;	postVisitDirectory	postVisitDirectory
 	m	(Ljava/lang/Object;Ljava/nio/file/attribute/BasicFileAttributes;)Ljava/nio/file/FileVisitResult;	visitFile	visitFile
 		p	1		filePath
 		p	2		fileAttributes
+	m	(Ljava/nio/file/Path;Ljava/nio/file/attribute/BasicFileAttributes;)Ljava/nio/file/FileVisitResult;	visitFile	visitFile
 	m	(Ljava/lang/Object;Ljava/io/IOException;)Ljava/nio/file/FileVisitResult;	visitFileFailed	visitFileFailed
 		p	1		filePath
 		p	2		iOException
+	m	(Ljava/nio/file/Path;Ljava/io/IOException;)Ljava/nio/file/FileVisitResult;	visitFileFailed	visitFileFailed
 c	net/minecraft/class_1_467	ext/world/gen/hub/fragment/HubFragmentHallwayFwd
 	m	(Lnet/minecraft/class_1_134;Lnet/minecraft/class_1_290;)Z	method_1_1509	canGenerateAt
 		p	1		world
@@ -6783,9 +6545,9 @@ c	net/minecraft/class_1_468	ext/world/biome/Biome
 	f	D	field_1_2181	preferredHumidity
 	f	Lnet/minecraft/class_1_491;	field_1_2183	generatorType
 	m	(DDLnet/minecraft/class_1_491;)V	<init>	
-		p	1	double1	noiseX
-		p	3	double2	preferredHumidity
-		p	5	class_1_491	generatorType
+		p	1		noiseX
+		p	3		preferredHumidity
+		p	5		generatorType
 	m	(Ljava/util/Random;)V	method_1_1524	prepare
 		p	1		random
 	m	(DDLnet/minecraft/class_1_491;)Lnet/minecraft/class_1_468;	method_1_1525	nearest
@@ -6794,14 +6556,14 @@ c	net/minecraft/class_1_468	ext/world/biome/Biome
 		p	2		world
 	m	()I	method_1_1527	getPriority
 	m	(Lnet/minecraft/class_1_468;)V	method_1_1528	register
-		p	0	class_1_468	biome
+		p	0		biome
 	m	(Ljava/util/Random;)V	method_1_1529	reseedAll
 		p	0		random
 	m	()V	method_1_1530	registerDefaults
 c	net/minecraft/class_1_469	ext/client/EncryptedPath
 	f	Ljava/lang/Object;	field_1_2185	data
 	m	(Ljava/lang/Object;)V	<init>	
-		p	1	object	data
+		p	1		data
 c	net/minecraft/class_1_470	ext/util/command/CommandMap
 c	net/minecraft/class_1_471	ext/newitem/BookIItem
 	m	(I)V	<init>	
@@ -6814,7 +6576,14 @@ c	net/minecraft/class_1_472	ext/client/render/PartPose
 	f	F	field_1_2188	z
 	f	F	field_1_2189	x
 	f	F	field_1_2190	y
+	m	(FFF)V	<init>	<init>
+		p	1	float1	x
+		p	2	float2	y
+		p	3	float3	z
 	m	(FFF)Lnet/minecraft/class_1_472;	method_1_1531	offset
+		p	0	float1	x
+		p	1	float2	y
+		p	2	float3	z
 c	net/minecraft/class_1_473	ext/client/entity/player/ClientZMInteractionManager
 	f	F	field_1_2191	previousBlockDamage
 	f	F	field_1_2192	blockDestroySoundCounter
@@ -6925,9 +6694,9 @@ c	net/minecraft/class_1_484	net/minecraft/client/entity/mob/player/ClientPlayerE
 	f	I	field_1_2212	dashTimer
 	f	Lnet/minecraft/client/Minecraft;	field_1_2214	minecraft
 	m	(Lnet/minecraft/client/Minecraft;Lnet/minecraft/class_1_134;Lnet/minecraft/class_1_446;)V	<init>	
-		p	1	minecraft	minecraft
-		p	2	class_1_1342	world
-		p	3	class_1_4462	session
+		p	1		minecraft
+		p	2		world
+		p	3		session
 	m	(Lnet/minecraft/class_1_169;)V	method_1_1365	openSignEditor
 		p	1		sign
 	m	(Lnet/minecraft/class_1_635;I)V	method_1_1366	pickUp
@@ -6940,11 +6709,14 @@ c	net/minecraft/class_1_484	net/minecraft/client/entity/mob/player/ClientPlayerE
 	m	(Lnet/minecraft/class_1_526;)V	method_1_1375	openFurnaceMenu
 		p	1		furnace
 	m	(Lnet/minecraft/client/Minecraft;)V	method_1_1543	openSurvivalInventory
-		p	1	minecraft	minecraft
+		p	1		minecraft
+	m	(Ljava/lang/Object;)V	method_1_1544	openModScreen
+		p	1		screen
 	m	()V	method_1_1545	onMobUpdate
 	m	(Ljava/lang/String;)V	method_1_1546	sendChat
 		p	1		content
 	m	()V	method_1_1547	releaseAllKeys
+	m	()V	method_1_1550	baseMobTick
 	m	(Lnet/minecraft/class_1_635;)V	method_1_1551	attack
 		p	1		target
 	m	()I	method_1_1552	getDisplayArmorProtection
@@ -7029,7 +6801,7 @@ c	net/minecraft/class_1_493	net/minecraft/util/IProgressListener
 c	net/minecraft/class_1_494	ext/client/visuals/VisualsNostalgy
 	f	Lnet/minecraft/class_1_801;	field_1_2233	manager
 	m	(Lnet/minecraft/class_1_801;)V	<init>	
-		p	1	class_1_801	manager
+		p	1		manager
 c	net/minecraft/class_1_495	ext/client/gui/screen/AltMultiplayerScreen
 	f	Lnet/minecraft/class_1_443;	field_1_2234	screen
 	f	I	field_1_2235	updateCounter
@@ -7056,10 +6828,13 @@ c	net/minecraft/class_1_496	ext/client/EncryptedPaths
 	f	Lnet/minecraft/class_1_469;	field_1_2244	Pos
 	f	Lnet/minecraft/class_1_469;	field_1_2245	RSA
 	m	(Lnet/minecraft/class_1_469;)Ljava/lang/String;	method_1_1562	decrypt
-		p	0	class_1_469	path
+		p	0		path
 c	net/minecraft/class_1_497	ext/client/render/PartDefinitionElement
 	f	Lnet/minecraft/class_1_472;	field_1_2246	offset
 	f	Lnet/minecraft/class_1_733;	field_1_2247	cubeList
+	f	Ljava/lang/String;	field_1_2248	name
+	m	(Ljava/lang/String;Lnet/minecraft/class_1_733;Lnet/minecraft/class_1_472;)V	<init>	<init>
+		p	1	string	name
 c	net/minecraft/class_1_498	ext/util/command/CommandRClouds
 c	net/minecraft/class_1_499	ext/block/ObsidanExtBlock
 	m	(Ljava/util/Random;)I	method_1_2315	getBaseDropCount
@@ -7108,14 +6883,15 @@ c	net/minecraft/class_1_502	net/minecraft/world/gen/feature/CactusFeature
 		p	4		y
 		p	5		z
 c	net/minecraft/class_1_503	ext/block/FallingExtBlock
+	f	Z	field_1_2255	fallImmediately
 	m	(II)V	<init>	<init>
 		p	1		id
-		p	2	integer2	metadata
+		p	2		metadata
 	m	(Lnet/minecraft/class_1_134;III)V	method_1_1567	tickImpl
 		p	1		world
-		p	2	integer2	x
-		p	3	integer3	y
-		p	4	integer4	z
+		p	2		x
+		p	3		y
+		p	4		z
 	m	(Lnet/minecraft/class_1_134;III)Z	method_1_1568	method_1_1568
 		p	0		world
 		p	1		x
@@ -7167,7 +6943,7 @@ c	net/minecraft/class_1_504	net/minecraft/world/chunk/storage/AlphaChunkStorage
 c	net/minecraft/class_1_505	ext/world/gen/cities/v2/ICitiesV2
 	m	(Lnet/minecraft/class_1_134;IILnet/minecraft/class_1_609;)V	method_1_1572	generate
 		p	1		world
-		p	4	class_1_609	interior
+		p	4		interior
 	m	()F	method_1_1573	getWeight
 c	net/minecraft/class_1_506	ext/network/hub/HubServerDetectorThread
 	f	Lnet/minecraft/class_1_738;	field_1_2258	serverList
@@ -7182,7 +6958,7 @@ c	net/minecraft/class_1_507	ext/client/render/MeshDefinition
 c	net/minecraft/class_1_508	ext/client/visuals/VisualsLucky8
 	f	Lnet/minecraft/class_1_801;	field_1_2263	manager
 	m	(Lnet/minecraft/class_1_801;)V	<init>	
-		p	1	class_1_801	manager
+		p	1		manager
 c	net/minecraft/class_1_509	net/minecraft/client/render/texture/WaterSprite
 	f	[F	field_1_2264	heat
 	f	[F	field_1_2265	heatDelta
@@ -7194,7 +6970,10 @@ c	net/minecraft/class_1_510	ext/client/render/model/CatBombModel
 	f	Lnet/minecraft/class_1_539;	field_1_2270	LAYER_LOCATION
 	m	(Lnet/minecraft/class_1_349;)V	<init>	
 		p	1		model
+	m	(Lnet/minecraft/class_1_635;FFFFF)V	method_1_1575	method_1_2206
 	m	()Lnet/minecraft/class_1_334;	method_1_1576	createBodyLayer
+	m	(Ljava/lang/Object;FFFFF)V	method_1_2206	method_1_2206
+	m	(Lnet/minecraft/class_1_635;FFFFF)V	method_1_2206	method_1_2206
 c	net/minecraft/class_1_511	ext/block/WoodModDoorExtBlock
 	f	I	field_1_2271	droppedItemId
 	m	(III)V	<init>	
@@ -7218,17 +6997,17 @@ c	net/minecraft/class_1_513	net/minecraft/item/SwordItem
 	m	(II)V	<init>	
 		p	1		id
 		p	2		tier
+	m	(Lnet/minecraft/class_1_635;)I	method_1_1001	getAttackDamage
+		p	1		target
+	m	(Lnet/minecraft/class_1_263;Lnet/minecraft/class_1_820;)V	method_1_1007	attack
+		p	1		stack
+		p	2		target
 	m	(Lnet/minecraft/class_1_263;IIII)V	method_1_994	mineBlock
 		p	1		stack
 		p	2		x
 		p	3		y
 		p	4		z
 		p	5		face
-	m	(Lnet/minecraft/class_1_635;)I	method_1_1001	getAttackDamage
-		p	1		target
-	m	(Lnet/minecraft/class_1_263;Lnet/minecraft/class_1_820;)V	method_1_1007	attack
-		p	1		stack
-		p	2		target
 c	net/minecraft/class_1_514	net/minecraft/client/gui/screen/inventory/menu/InventoryMenuSlot
 	f	I	field_1_2273	x
 	f	I	field_1_2274	y
@@ -7405,15 +7184,15 @@ c	net/minecraft/class_1_518	net/minecraft/world/chunk/WorldChunk
 	f	Z	field_1_2298	dirty
 		c	Used to check if this chunk has changes that need to be saved to disk.
 	f	I	field_1_2299	chunkZ
+	m	(Lnet/minecraft/class_1_134;II)V	<init>	
+		p	1		world
+		p	2		chunkX
+		p	3		chunkZ
 	m	(Lnet/minecraft/class_1_134;[BII)V	<init>	
 		p	1		world
 		p	2		blocks
 		p	3		chunkX
 		p	4		chunkZ
-	m	(Lnet/minecraft/class_1_134;II)V	<init>	
-		p	1		world
-		p	2		chunkX
-		p	3		chunkZ
 	m	()V	method_1_1595	populateHeightMapOnly
 	m	(Lnet/minecraft/class_1_635;)V	method_1_1596	addEntity
 		p	1		entity
@@ -7614,7 +7393,7 @@ c	net/minecraft/class_1_529	ext/util/command/CommandMatFullBright
 c	net/minecraft/class_1_530	ext/block/DirtExtBlock
 	m	(II)V	<init>	<init>
 		p	1		id
-		p	2	integer2	metadata
+		p	2		metadata
 c	net/minecraft/class_1_531	net/minecraft/client/render/entity/PrimedTntRenderer
 	f	Lnet/minecraft/class_1_672;	field_1_2320	blockRenderer
 	m	(Lnet/minecraft/class_1_635;DDDFF)V	method_1_1386	render
@@ -7912,6 +7691,8 @@ c	net/minecraft/class_1_546	ext/client/visuals/VisualsOptions
 	f	I	field_1_2365	skyNightColor
 	f	Z	field_1_2366	extendedTextureAtlas
 	f	I	field_1_2367	skyDayColor
+	m	(Lnet/minecraft/client/Minecraft;)V	method_1_1670	apply
+		p	1	minecraft	minecraft
 	m	(Ljava/io/InputStream;)Lnet/minecraft/class_1_546;	method_1_1671	readVisualsOptions
 		p	0		inputStream
 c	net/minecraft/class_1_547	net/minecraft/block/RailBlock
@@ -7963,8 +7744,8 @@ c	net/minecraft/class_1_547	net/minecraft/block/RailBlock
 		p	4		z
 c	net/minecraft/class_1_548	ext/block/OreExtBlock
 	m	(II)V	<init>	
-		p	1	integer1	id
-		p	2	integer2	metadata
+		p	1		id
+		p	2		metadata
 	m	(Ljava/util/Random;)I	method_1_2315	getBaseDropCount
 		p	1		random
 	m	(ILjava/util/Random;)I	method_1_2337	getDropItem
@@ -7975,12 +7756,12 @@ c	net/minecraft/class_1_549	ext/util/demo/HandlerDemoPlayer
 	f	Ljava/lang/String;	field_1_2369	playerName
 	f	Ljava/util/List;	field_1_2370	frames
 	m	(Ljava/util/List;Ljava/util/List;)V	<init>	
-		p	1	list1	frames
-		p	2	list2	chatEvents
+		p	1		frames
+		p	2		chatEvents
 	m	(Ljava/util/List;Ljava/util/List;Ljava/lang/String;)V	<init>	
-		p	1	list1	frames
-		p	2	list2	chatEvents
-		p	3	string	playerName
+		p	1		frames
+		p	2		chatEvents
+		p	3		playerName
 	m	(Ljava/lang/String;)V	method_1_1673	writeDemoFile
 		p	1		demoFile
 	m	(Ljava/lang/String;)Lnet/minecraft/class_1_549;	method_1_1674	readDemoFile
@@ -8112,7 +7893,7 @@ c	net/minecraft/class_1_558	net/minecraft/client/gui/screen/DownloadingTerrainSc
 		p	3		tickDelta
 c	net/minecraft/class_1_559	ext/block/SpongeExtBlock
 	m	(I)V	<init>	
-		p	1	integer	id
+		p	1		id
 	m	(Lnet/minecraft/class_1_134;III)V	method_1_2334	onRemoved
 		p	1		world
 		p	2		x
@@ -8328,20 +8109,20 @@ c	net/minecraft/class_1_563	net/minecraft/client/render/world/WorldRenderer
 		p	5		maxY
 		p	6		maxZ
 c	net/minecraft/class_1_564	net/minecraft/world/gen/feature/DungeonFeature
+	m	(Ljava/util/Random;)Ljava/lang/String;	method_1_1712	pickDungeonType
+		p	1		random
+	m	(Ljava/util/Random;)Lnet/minecraft/class_1_263;	method_1_1713	pickLoot
+		p	1		random
 	m	(Lnet/minecraft/class_1_134;Ljava/util/Random;III)Z	method_1_888	place
 		p	1		world
 		p	2		random
 		p	3		x
 		p	4		y
 		p	5		z
-	m	(Ljava/util/Random;)Ljava/lang/String;	method_1_1712	pickDungeonType
-		p	1		random
-	m	(Ljava/util/Random;)Lnet/minecraft/class_1_263;	method_1_1713	pickLoot
-		p	1		random
 c	net/minecraft/class_1_565	ext/client/gui/overlay/ZMWavesOverlay
 	f	Lnet/minecraft/client/Minecraft;	field_1_2450	minecraft
 	m	(Lnet/minecraft/client/Minecraft;)V	<init>	
-		p	1	minecraft	minecraft
+		p	1		minecraft
 	m	(Lnet/minecraft/class_1_699;II)V	method_1_1714	RenderOverlay
 		p	1		gameGui
 c	net/minecraft/class_1_566	net/minecraft/isom/IsomPreviewCanvasOS
@@ -8483,7 +8264,7 @@ c	net/minecraft/class_1_581	net/minecraft/crafting/MineralRecipes
 c	net/minecraft/class_1_582	ext/block/OldFireExtBloick
 	m	(II)V	<init>	
 		p	1		id
-		p	2	integer2	metadata
+		p	2		metadata
 	m	(Lnet/minecraft/class_1_134;IIIILjava/util/Random;)V	method_1_1734	
 		p	1		world
 		p	2		x
@@ -8503,7 +8284,7 @@ c	net/minecraft/class_1_582	ext/block/OldFireExtBloick
 	m	(Lnet/minecraft/class_1_134;III)Z	method_1_1737	
 		p	1		world
 	m	(III)V	method_1_1738	
-		p	1	integer1	blockId
+		p	1		blockId
 	m	(Lnet/minecraft/class_1_594;III)Z	method_1_1739	
 		p	1		world
 		p	2		x
@@ -9073,7 +8854,7 @@ c	net/minecraft/class_1_613	ext/network/RemoteDemoPlayerEntity
 	f	I	field_1_2706	chatIndex
 	m	(Lnet/minecraft/class_1_134;Lnet/minecraft/class_1_549;)V	<init>	
 		p	1		world
-		p	2	class_1_549	demoPlayer
+		p	2		demoPlayer
 	m	()V	method_1_1813	finishPlayback
 	m	(Lnet/minecraft/class_1_635;I)Z	method_1_1851	takeDamage
 		p	1		source
@@ -10049,19 +9830,19 @@ c	net/minecraft/class_1_644	net/minecraft/client/gui/widget/ButtonWidget
 		p	1		mouseX
 		p	2		mouseY
 	m	(Lnet/minecraft/client/Minecraft;II)Z	method_1_1963	renderBackground
-		p	1	minecraft	minecraft
-		p	2	integer2	mouseX
-		p	3	integer3	mouseY
+		p	1		minecraft
+		p	2		mouseX
+		p	3		mouseY
 	m	(Lnet/minecraft/client/Minecraft;II)V	method_1_1964	render
-		p	1	minecraft	minecraft
-		p	2	integer2	mouseX
-		p	3	integer3	mouseY
+		p	1		minecraft
+		p	2		mouseX
+		p	3		mouseY
 	m	(Z)I	method_1_1967	getYImage
 		p	1		hovered
 	m	(Lnet/minecraft/client/Minecraft;II)V	method_1_1968	mouseClicked
-		p	1	minecraft	minecraft
-		p	2	integer2	mouseX
-		p	3	integer3	mouseY
+		p	1		minecraft
+		p	2		mouseX
+		p	3		mouseY
 c	net/minecraft/class_1_645	ext/util/command/CommandName
 c	net/minecraft/class_1_646	net/minecraft/block/RedstoneTorchToggleEntry
 	f	J	field_1_2974	time
@@ -10135,8 +9916,8 @@ c	net/minecraft/class_1_652	net/minecraft/block/entity/MobSpawnerBlockEntity
 	m	()Z	method_1_1978	isNearPlayer
 c	net/minecraft/class_1_653	ext/block/StoneExtBlock
 	m	(II)V	<init>	
-		p	1	integer1	id
-		p	2	integer2	metadata
+		p	1		id
+		p	2		metadata
 	m	(ILjava/util/Random;)I	method_1_2337	getDropItem
 		p	1		metadata
 		p	2		random
@@ -10205,6 +9986,8 @@ c	net/minecraft/class_1_659	net/minecraft/client/entity/particle/RainSplashParti
 		p	5		dz
 		p	6		forwards
 		p	7		sideways
+c	net/minecraft/class_1_66	net/minecraft/isom/IsomPreviewApplet
+	f	Lnet/minecraft/class_1_439;	field_1_669	canvas
 c	net/minecraft/class_1_660	net/minecraft/client/entity/particle/WaterSplashParticle
 	m	(Lnet/minecraft/class_1_134;DDDDDD)V	<init>	
 		p	1		world
@@ -10218,9 +10001,10 @@ c	net/minecraft/class_1_661	ext/block/DoorExtBlock
 	m	(ILnet/minecraft/class_1_243;)V	<init>	
 		p	1		id
 		p	2		material
-	m	(I)V	method_1_1984	method_1_1984
+	m	(I)V	method_1_1984	updateShape
 		p	1		metadata
-	m	(Lnet/minecraft/class_1_134;IIIZ)V	method_1_1986	method_1_1986
+	m	(I)I	method_1_1985	getFacing
+	m	(Lnet/minecraft/class_1_134;IIIZ)V	method_1_1986	updateOpenState
 		p	1		world
 		p	2		x
 		p	3		y
@@ -10532,7 +10316,7 @@ c	net/minecraft/class_1_680	ext/client/render/model/BlockBenchImportModel
 c	net/minecraft/class_1_681	ext/client/visuals/VisualsIrrigant
 	f	Lnet/minecraft/class_1_801;	field_1_3064	manager
 	m	(Lnet/minecraft/class_1_801;)V	<init>	
-		p	1	class_1_801	manager
+		p	1		manager
 c	net/minecraft/class_1_682	ext/util/command/CommandSaveDemo
 c	net/minecraft/class_1_683	ext/network/packet/Packet72RemoteMessageOverlay
 	f	Ljava/lang/String;	field_1_3067	message
@@ -10608,9 +10392,11 @@ c	net/minecraft/class_1_688	net/minecraft/crafting/CraftingManagerComparator
 	m	(Ljava/lang/Object;Ljava/lang/Object;)I	compare	compare
 		p	1		recipe1
 		p	2		recipe2
+	m	(Lnet/minecraft/class_1_852;Lnet/minecraft/class_1_852;)I	compare	compare
 	m	(Lnet/minecraft/class_1_852;Lnet/minecraft/class_1_852;)I	method_1_2075	compareImpl
 		p	1		recipe1
 		p	2		recipe2
+	m	(Lnet/minecraft/class_1_852;Lnet/minecraft/class_1_852;)I	method_1_2076	compare
 c	net/minecraft/class_1_689	ext/util/command/CommandSummonSpaceMan2
 c	net/minecraft/class_1_690	net/minecraft/client/render/texture/CompassSprite
 	f	[I	field_1_3084	compass
@@ -10672,10 +10458,10 @@ c	net/minecraft/class_1_694	ext/newitem/BookIIIItem
 		p	3		player
 c	net/minecraft/class_1_695	net/minecraft/world/chunk/ChunkNibbleStorage
 	f	[B	field_1_3092	data
-	m	([B)V	<init>	
-		p	1		data
 	m	(I)V	<init>	
 		p	1		size
+	m	([B)V	<init>	
+		p	1		data
 	m	()Z	method_1_2078	hasData
 	m	(IIII)V	method_1_2079	set
 		p	1		x
@@ -10687,12 +10473,6 @@ c	net/minecraft/class_1_695	net/minecraft/world/chunk/ChunkNibbleStorage
 		p	2		y
 		p	3		z
 c	net/minecraft/class_1_696	ext/world/gen/FrigidHighwoodGenerator
-	m	(Lnet/minecraft/class_1_134;Ljava/util/Random;III)Z	method_1_888	place
-		p	1		world
-		p	2		random
-		p	3		x
-		p	4		y
-		p	5		z
 	m	(Lnet/minecraft/class_1_134;Ljava/util/Random;III)Z	method_1_2081	
 		p	1		world
 		p	2		random
@@ -10706,6 +10486,12 @@ c	net/minecraft/class_1_696	ext/world/gen/FrigidHighwoodGenerator
 	m	(Lnet/minecraft/class_1_134;Ljava/util/Random;III)Z	method_1_2085	
 		p	1		world
 		p	2		random
+	m	(Lnet/minecraft/class_1_134;Ljava/util/Random;III)Z	method_1_888	place
+		p	1		world
+		p	2		random
+		p	3		x
+		p	4		y
+		p	5		z
 c	net/minecraft/class_1_697	ext/network/SkinManager
 	f	Z	field_1_3094	conf_cacheSkins
 	f	Ljava/util/HashMap;	field_1_3095	skins
@@ -10748,7 +10534,7 @@ c	net/minecraft/class_1_699	net/minecraft/client/gui/GameGui
 	f	[Ljava/lang/String;	field_1_3121	chunkNames
 	f	Ljava/util/Random;	field_1_3122	random
 	m	(Lnet/minecraft/client/Minecraft;)V	<init>	
-		p	1	minecraft	minecraft
+		p	1		minecraft
 	m	(FZII)V	method_1_2088	render
 		p	1		tickDelta
 		p	2		screenOpen
@@ -10793,7 +10579,7 @@ c	net/minecraft/class_1_701	ext/modloader/ExtBaseMod
 c	net/minecraft/class_1_702	ext/block/ExtClothPanel
 	m	(II)V	<init>	<init>
 		p	1		id
-		p	2	integer2	metadata
+		p	2		metadata
 	m	(Ljava/util/Random;)I	method_1_2315	getBaseDropCount
 		p	1		random
 	m	(I)I	method_1_2333	getSprite
@@ -10856,8 +10642,10 @@ c	net/minecraft/class_1_707	ext/client/visuals/VisualsPackList
 	f	Ljava/util/Map;	field_1_3148	packCache
 	f	Lnet/minecraft/client/Minecraft;	field_1_3149	minecraft
 	m	(Lnet/minecraft/client/Minecraft;Ljava/io/File;)V	<init>	
-		p	1	minecraft	minecraft
+		p	1		minecraft
+		p	2	file	runDir
 	m	()V	method_1_2098	refreshAvailablePacks
+	m	()Ljava/util/List;	method_1_2099	getAvaliableVisuals
 	m	(Lnet/minecraft/class_1_256;)Z	method_1_2100	setSelectedPack
 		p	1		pack
 c	net/minecraft/class_1_708	ext/util/command/CommandSVCheats
@@ -10889,6 +10677,33 @@ c	net/minecraft/class_1_709	net/minecraft/client/gui/screen/inventory/menu/Inven
 		p	2		y
 	m	(Lnet/minecraft/class_1_514;)V	method_1_2104	renderSlot
 		p	1		slot
+c	net/minecraft/class_1_71	net/minecraft/entity/projectile/ArrowEntity
+	f	I	field_1_707	inBlockTicks
+	f	I	field_1_708	block
+	f	I	field_1_709	inAirTicks
+	f	Lnet/minecraft/class_1_820;	field_1_710	shooter
+	f	I	field_1_711	blockX
+	f	Z	field_1_712	inGround
+	f	I	field_1_713	blockY
+	f	I	field_1_714	blockZ
+	f	I	field_1_715	shake
+	m	(Lnet/minecraft/class_1_134;)V	<init>	
+		p	1		world
+	m	(Lnet/minecraft/class_1_134;Lnet/minecraft/class_1_820;)V	<init>	
+		p	1		world
+		p	2		shooter
+	m	(Lnet/minecraft/class_1_592;)V	method_1_1866	writeCustomNbt
+		p	1		nbt
+	m	(Lnet/minecraft/class_1_592;)V	method_1_1876	readCustomNbt
+		p	1		nbt
+	m	(Lnet/minecraft/class_1_365;)V	method_1_1891	onPlayerCollision
+		p	1		player
+	m	(DDDFF)V	method_1_643	shoot
+		p	1		velocityX
+		p	3		velocityY
+		p	5		velocityZ
+		p	7		power
+		p	8		variance
 c	net/minecraft/class_1_710	net/minecraft/item/StewItem
 	m	(II)V	<init>	
 		p	1		id
@@ -10900,8 +10715,8 @@ c	net/minecraft/class_1_710	net/minecraft/item/StewItem
 c	net/minecraft/class_1_711	ext/block/ButtonExtBlock
 	m	(II)V	<init>	<init>
 		p	1		id
-		p	2	integer2	metadata
-	m	(Lnet/minecraft/class_1_134;III)Z	method_1_2105	method_1_2105
+		p	2		metadata
+	m	(Lnet/minecraft/class_1_134;III)Z	method_1_2105	canSurviveOrBreak
 		p	1		world
 		p	2		x
 		p	3		y
@@ -11025,12 +10840,6 @@ c	net/minecraft/class_1_717	net/minecraft/nbt/NbtInt
 	m	(Ljava/io/DataInput;)V	method_1_1267	read
 		p	1		input
 c	net/minecraft/class_1_718	ext/world/gen/HouseSmallGenerator
-	m	(Lnet/minecraft/class_1_134;Ljava/util/Random;III)Z	method_1_888	place
-		p	1		world
-		p	2		random
-		p	3		x
-		p	4		y
-		p	5		z
 	m	(Lnet/minecraft/class_1_134;Ljava/util/Random;)V	method_1_2115	
 		p	1		world
 		p	2		random
@@ -11043,10 +10852,16 @@ c	net/minecraft/class_1_718	ext/world/gen/HouseSmallGenerator
 		p	3		x
 		p	4		y
 		p	5		z
+	m	(Lnet/minecraft/class_1_134;Ljava/util/Random;III)Z	method_1_888	place
+		p	1		world
+		p	2		random
+		p	3		x
+		p	4		y
+		p	5		z
 c	net/minecraft/class_1_719	ext/block/TNTExtBlock
 	m	(II)V	<init>	
-		p	1	integer1	id
-		p	2	integer2	metadata
+		p	1		id
+		p	2		metadata
 	m	(Lnet/minecraft/class_1_134;III)V	method_1_2284	onExploded
 		p	1		world
 		p	2		x
@@ -11068,6 +10883,17 @@ c	net/minecraft/class_1_719	ext/block/TNTExtBlock
 		p	5		neighborBlock
 	m	(I)I	method_1_2333	getSprite
 		p	1		face
+c	net/minecraft/class_1_72	ext/block/ExtTransparentBlock
+	m	(IILnet/minecraft/class_1_243;Z)V	<init>	
+		p	1		id
+		p	2		metadata
+		p	3		material
+	m	(Lnet/minecraft/class_1_594;IIII)Z	method_1_2308	shouldRenderFace
+		p	1		world
+		p	2		x
+		p	3		y
+		p	4		z
+		p	5		face
 c	net/minecraft/class_1_720	net/minecraft/item/PickaxeItem
 	f	I	field_1_3168	tier
 	m	(II)V	<init>	
@@ -11161,8 +10987,8 @@ c	net/minecraft/class_1_728	ext/block/JukeboxExtBlock
 		p	1		face
 c	net/minecraft/class_1_729	ext/block/SnowLayerExtBlock
 	m	(II)V	<init>	
-		p	1	integer1	id
-		p	2	integer2	metadata
+		p	1		id
+		p	2		metadata
 	m	(Lnet/minecraft/class_1_134;IIII)V	method_1_2280	afterMinedByPlayer
 		p	1		world
 		p	2		x
@@ -11202,6 +11028,7 @@ c	net/minecraft/class_1_729	ext/block/SnowLayerExtBlock
 	m	(ILjava/util/Random;)I	method_1_2337	getDropItem
 		p	1		metadata
 		p	2		random
+c	net/minecraft/class_1_73	ext/util/command/CommandGPU
 c	net/minecraft/class_1_730	net/minecraft/client/render/model/entity/HumanoidModel
 	f	Lnet/minecraft/class_1_255;	field_1_3185	leftLeg
 	f	Lnet/minecraft/class_1_255;	field_1_3186	rightArm
@@ -11339,10 +11166,10 @@ c	net/minecraft/class_1_735	ext/world/gen/hub/HubConnector
 	f	I	field_1_3208	side
 	f	Lnet/minecraft/class_1_747;	field_1_3209	fragment
 	m	(Lnet/minecraft/class_1_747;III)V	<init>	
-		p	1	class_1_747	fragment
-		p	2	integer2	side
-		p	3	integer3	x
-		p	4	integer4	z
+		p	1		fragment
+		p	2		side
+		p	3		x
+		p	4		z
 	m	()Z	method_1_2153	isLinked
 c	net/minecraft/class_1_736	net/minecraft/client/render/model/entity/SpiderModel
 	f	Lnet/minecraft/class_1_255;	field_1_3210	frontMiddleLeftLeg
@@ -11387,11 +11214,23 @@ c	net/minecraft/class_1_738	ext/network/hub/LanServerList
 	m	(Ljava/lang/String;Ljava/net/InetAddress;)V	method_1_2161	addServer
 		p	2		address
 c	net/minecraft/class_1_739	ext/util/command/CommandFly
+c	net/minecraft/class_1_74	ext/world/gen/hub/HubChunkProviderGenerate
+	f	Lnet/minecraft/class_1_393;	field_1_718	hubWorld
+	f	Ljava/util/Random;	field_1_719	random2
+	m	(Lnet/minecraft/class_1_393;)V	<init>	
+		p	1		hub
+	m	(II)Lnet/minecraft/class_1_518;	method_1_1792	getChunk
+		p	1		chunkX
+		p	2		chunkZ
+	m	(Lnet/minecraft/class_1_602;II)V	method_1_1794	populateChunk
+		p	1		source
+		p	2		chunkX
+		p	3		chunkZ
 c	net/minecraft/class_1_740	net/minecraft/client/ClientPlayerInteractionManager
 	f	Z	field_1_3226	creative
 	f	Lnet/minecraft/client/Minecraft;	field_1_3227	minecraft
 	m	(Lnet/minecraft/client/Minecraft;)V	<init>	
-		p	1	minecraft	minecraft
+		p	1		minecraft
 	m	()F	method_1_2162	getReach
 	m	(Lnet/minecraft/class_1_134;)V	method_1_2163	initWorld
 		p	1		world
@@ -11432,14 +11271,14 @@ c	net/minecraft/class_1_740	net/minecraft/client/ClientPlayerInteractionManager
 c	net/minecraft/class_1_741	ext/client/SoundEngineThread
 	f	Lnet/minecraft/client/Minecraft;	field_1_3228	minecraft
 	m	(Lnet/minecraft/client/Minecraft;)V	<init>	
-		p	1	minecraft	minecraft
+		p	1		minecraft
 	m	()V	run	run
 c	net/minecraft/class_1_742	ext/block/PressurePlateExtBlock
 	f	Lnet/minecraft/class_1_663;	field_1_3229	activationRule
 	m	(IILnet/minecraft/class_1_663;)V	<init>	
-		p	1	integer1	id
-		p	2	integer2	metadata
-		p	3	class_1_663	activationRule
+		p	1		id
+		p	2		metadata
+		p	3		activationRule
 	m	(Lnet/minecraft/class_1_594;IIII)Z	method_1_2277	hasSignal
 		p	1		world
 		p	2		x
@@ -11497,7 +11336,7 @@ c	net/minecraft/class_1_742	ext/block/PressurePlateExtBlock
 		p	4		z
 c	net/minecraft/class_1_743	ext/block/SignExtBlock
 	m	(ILjava/lang/Class;Z)V	<init>	
-		p	1	integer	id
+		p	1		id
 	m	(Lnet/minecraft/class_1_134;III)Lnet/minecraft/class_1_887;	method_1_2287	getOutlineShape
 		p	1		world
 		p	2		x
@@ -11604,10 +11443,15 @@ c	net/minecraft/class_1_749	ext/phys/Direction
 	f	I	field_1_3253	direction
 	f	Lnet/minecraft/class_1_749;	field_1_3254	ZM
 	m	(Ljava/lang/String;II)V	<init>	
-		p	3	integer3	direction
+		p	3		direction
 	m	(Lnet/minecraft/class_1_749;I)Lnet/minecraft/class_1_749;	method_1_2183	rotate
 		p	0		direction
 	m	(Ljava/lang/String;)Lnet/minecraft/class_1_749;	method_1_2186	valueOf
+c	net/minecraft/class_1_75	ext/client/gui/screen/cheat/ButtonItemCheat
+	f	I	field_1_720	bID
+	f	Lnet/minecraft/class_1_443;	field_1_721	caller
+	m	(IIILjava/lang/String;ILnet/minecraft/class_1_443;)V	<init>	<init>
+		p	6		screen
 c	net/minecraft/class_1_750	net/minecraft/block/ClayBlock
 	m	(II)V	<init>	
 		p	1		id
@@ -11622,16 +11466,16 @@ c	net/minecraft/class_1_752	ext/util/command/CommandSVAllowRNet
 c	net/minecraft/class_1_753	pl/counter185/komagawa/Refl
 	c	A simple Reflection Helper
 	m	(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;	method_1_2187	getField
-		p	0	object	fieldClass
-		p	1	string	fieldName
+		p	0		fieldClass
+		p	1		fieldName
 	m	(Ljava/lang/Object;)Ljava/lang/String;	method_1_2188	getClassName
-		p	0	object	clazz
+		p	0		clazz
 	m	(Ljava/lang/String;)Ljava/lang/Class;	method_1_2189	getClassFromName
 		p	0		className
 	m	(Ljava/lang/String;[Ljava/lang/Class;[Ljava/lang/Object;)Ljava/lang/Object;	method_1_2190	instantiate
-		p	0	string	className
-		p	1	arr	constructorArgsType
-		p	2	arrx	constructorArgs
+		p	0		className
+		p	1		constructorArgsType
+		p	2		constructorArgs
 	m	(Ljava/lang/String;)Z	method_1_2191	classExists
 		p	0		className
 	m	(Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Class;Ljava/lang/Object;)Ljava/lang/Object;	method_1_2192	invoke
@@ -11654,7 +11498,7 @@ c	net/minecraft/class_1_754	net/minecraft/inventory/DoubleInventory
 c	net/minecraft/class_1_755	ext/client/gui/overlay/FreerunClientOverlay
 	f	Lnet/minecraft/client/Minecraft;	field_1_3259	minecraft
 	m	(Lnet/minecraft/client/Minecraft;)V	<init>	
-		p	1	minecraft	minecraft
+		p	1		minecraft
 	m	(Lnet/minecraft/class_1_699;II)V	method_1_2193	renderOverlay
 		p	1		gameGui
 		p	2		n
@@ -11707,6 +11551,7 @@ c	net/minecraft/class_1_759	ext/world/gen/ChunkPopulatorThread
 	m	(Lnet/minecraft/class_1_246;)Z	method_1_2201	operationListHas
 		p	0		populateOperation
 	m	()V	run	run
+c	net/minecraft/class_1_76	net/minecraft/world/explosion/Explosion
 c	net/minecraft/class_1_760	ext/block/FarmlandExtBlock
 	m	(I)V	<init>	<init>
 		p	1		id
@@ -11804,7 +11649,7 @@ c	net/minecraft/class_1_763	ext/client/entity/player/ClientFreerunInteractionMan
 		p	4		face
 c	net/minecraft/class_1_764	ext/client/render/EntityModel
 	m	(Lnet/minecraft/class_1_352;Lnet/minecraft/class_1_767;IIFFFF)V	method_1_2205	renderToBuffer
-	m	(Ljava/lang/Object;FFFFF)V	method_1_2206	setupAnim
+	m	(Ljava/lang/Object;FFFFF)V	method_1_2206	setupAnimation
 	m	()Lnet/minecraft/class_1_334;	method_1_2207	createBodyLayer
 c	net/minecraft/class_1_765	ext/newblock/FreezerBlock
 	m	(IIZ)V	<init>	
@@ -11872,7 +11717,7 @@ c	net/minecraft/class_1_768	ext/newblock/MyconDoorBlock
 c	net/minecraft/class_1_769	ext/block/FireExtBlock
 	m	(II)V	<init>	
 		p	1		id
-		p	2	integer2	metadata
+		p	2		metadata
 	m	(Lnet/minecraft/class_1_594;III)Z	method_1_2214	
 		p	1		world
 		p	2		x
@@ -11885,7 +11730,7 @@ c	net/minecraft/class_1_769	ext/block/FireExtBlock
 		p	4		z
 		p	6		random
 	m	(III)V	method_1_2216	
-		p	1	integer1	blockId
+		p	1		blockId
 	m	(Lnet/minecraft/class_1_134;III)I	method_1_2217	
 		p	1		world
 		p	2		x
@@ -11936,6 +11781,26 @@ c	net/minecraft/class_1_769	ext/block/FireExtBlock
 		p	2		x
 		p	3		y
 		p	4		z
+c	net/minecraft/class_1_77	ext/network/packet/Packet210RemoteEntityData
+	f	I	field_1_722	id
+	f	D	field_1_723	px
+	f	D	field_1_724	py
+	f	D	field_1_725	rx
+	f	D	field_1_726	pz
+	f	D	field_1_727	ry
+	m	(IDDDDD)V	<init>	
+		p	1		id
+		p	2		px
+		p	4		py
+		p	6		pz
+		p	8		rx
+		p	10		ry
+	m	(Ljava/io/DataOutputStream;)V	method_1_2109	write
+		p	1		output
+	m	(Ljava/io/DataInputStream;)V	method_1_2110	read
+		p	1		input
+	m	(Lnet/minecraft/class_1_679;)V	method_1_2114	handle
+		p	1		handler
 c	net/minecraft/class_1_770	ext/inventory/EssenceTransformResult
 	f	[Lnet/minecraft/class_1_263;	field_1_3299	stackResult
 	m	(II)Lnet/minecraft/class_1_263;	method_1_1318	removeItem
@@ -12040,10 +11905,16 @@ c	net/minecraft/class_1_779	net/minecraft/block/BlockSandSounds
 		p	1		key
 		p	2		volume
 		p	3		pitch
+c	net/minecraft/class_1_78	net/minecraft/client/gui/screen/inventory/menu/CraftingTableScreen
+	f	Lnet/minecraft/class_1_901;	field_1_728	menu
+	m	(Lnet/minecraft/class_1_118;)V	<init>	
+		p	1		playerInventory
+	m	(F)V	method_1_2102	renderMenuBackground
+		p	1		tickDelta
 c	net/minecraft/class_1_780	ext/block/ReedExtBlock
 	m	(II)V	<init>	
-		p	1	integer1	id
-		p	2	integer2	sprite
+		p	1		id
+		p	2		sprite
 	m	(Lnet/minecraft/class_1_134;III)Z	method_1_2290	canBePlaced
 		p	1		world
 		p	2		x
@@ -12074,33 +11945,33 @@ c	net/minecraft/class_1_780	ext/block/ReedExtBlock
 	m	(ILjava/util/Random;)I	method_1_2337	getDropItem
 		p	1		metadata
 		p	2		random
-c	net/minecraft/class_1_781	ext/client/Shaders
+c	net/minecraft/class_1_781	ext/client/ShaderPipeline
 	f	Ljava/util/Random;	field_1_3315	random
 	f	Lnet/minecraft/client/Minecraft;	field_1_3324	minecraft
 	m	(Lnet/minecraft/client/Minecraft;)V	<init>	
-		p	1	minecraft	minecraft
+		p	1		minecraft
 	m	(Ljava/lang/String;)I	method_1_2229	readVertexShaderCode
 		p	1		shaderPath
 	m	(Ljava/lang/String;)I	method_1_2230	readFragmentShaderCode
 		p	1		shaderPath
 	m	(Lnet/minecraft/client/Minecraft;)I	method_1_2232	
-		p	1	minecraft	minecraft
+		p	1		minecraft
 	m	(Lnet/minecraft/client/Minecraft;FFFF)V	method_1_2233	
-		p	1	minecraft	minecraft
-		p	3	float3	r
-		p	4	float4	g
-		p	5	float5	b
+		p	1		minecraft
+		p	3		r
+		p	4		g
+		p	5		b
 	m	(Lnet/minecraft/client/Minecraft;)I	method_1_2234	
-		p	1	minecraft	minecraft
+		p	1		minecraft
 	m	(Lnet/minecraft/client/Minecraft;)I	method_1_2237	
-		p	1	minecraft	minecraft
+		p	1		minecraft
 	m	(ILnet/minecraft/client/Minecraft;)V	method_1_2238	
-		p	1	minecraft	minecraft
+		p	1		minecraft
 	m	()V	method_1_2239	loadShaders
 c	net/minecraft/class_1_782	net/minecraft/client/MinecraftAppletAWTCanvas
 	f	Lnet/minecraft/client/MinecraftApplet;	field_1_3330	applet
 	m	(Lnet/minecraft/client/MinecraftApplet;)V	<init>	
-		p	1	minecraftApplet	applet
+		p	1		applet
 	m	()V	addNotify	addNotify
 	m	()V	removeNotify	removeNotify
 c	net/minecraft/class_1_783	net/minecraft/block/TorchBlock
@@ -12173,8 +12044,8 @@ c	net/minecraft/class_1_784	ext/network/rnet/RecruitmentClientThread
 c	net/minecraft/class_1_785	ext/block/StairExtBlock
 	f	Lnet/minecraft/class_1_803;	field_1_3338	block
 	m	(ILnet/minecraft/class_1_803;)V	<init>	
-		p	1	integer	id
-		p	2	class_1_803	block
+		p	1		id
+		p	2		block
 	m	(Lnet/minecraft/class_1_594;IIII)I	method_1_2281	getSprite
 		p	1		world
 		p	2		x
@@ -12530,14 +12401,19 @@ c	net/minecraft/class_1_788	net/minecraft/network/packet/Packet23AddEntity
 	m	(Lnet/minecraft/class_1_679;)V	method_1_2114	handle
 		p	1		handler
 c	net/minecraft/class_1_789	ext/util/command/CommandManager
-	f	Ljava/util/ArrayList;	field_1_3345	command
+	f	Ljava/util/ArrayList;	field_1_3345	commands
 	f	Ljava/util/HashMap;	field_1_3347	bindCommands
 		c	Commands that have been binded to a key
 	f	Ljava/lang/String;	field_1_3348	typedString
 		c	A string value that contains what has been typed in the console
+	m	(Ljava/lang/String;)V	method_1_2249	runCommand
+	m	(I)V	method_1_2250	runKeyBind
 	m	()V	method_1_2251	registerCommands
+	m	(CI)V	method_1_2253	type
 	m	()V	method_1_2254	bindCommandsToKey
 	m	()V	method_1_2256	readAutoexecCfg
+c	net/minecraft/class_1_79	ext/network/hub/HubServerDetector
+	f	Ljava/lang/String;	field_1_730	__OBFID
 c	net/minecraft/class_1_790	net/minecraft/item/RedstoneItem
 	m	(I)V	<init>	
 		p	1		id
@@ -12593,7 +12469,7 @@ c	net/minecraft/class_1_794	ext/client/gui/screen/cheat/ItemPalletScreen
 	f	I	field_1_3361	lastCols
 	f	I	field_1_3362	lastRows
 	m	(Lnet/minecraft/client/Minecraft;)V	<init>	
-		p	1	minecraft	minecraft
+		p	1		minecraft
 	m	(Lnet/minecraft/class_1_644;)V	method_1_1486	buttonClicked
 		p	1		button
 	m	(IIF)V	method_1_1490	render
@@ -12616,7 +12492,7 @@ c	net/minecraft/class_1_796	ext/network/ImageHolder
 	m	()V	method_1_2269	initialize
 c	net/minecraft/class_1_797	ext/block/WorkbenchExtBlock
 	m	(I)V	<init>	
-		p	1	integer	id
+		p	1		id
 	m	(Lnet/minecraft/class_1_134;IIILnet/minecraft/class_1_365;)Z	method_1_2302	use
 		p	1		world
 		p	2		x
@@ -12638,7 +12514,7 @@ c	net/minecraft/class_1_799	net/minecraft/client/resource/ResourceDownloader
 		p	2		prefix
 	m	()V	method_1_2272	forceReload
 	m	(Ljava/io/BufferedReader;)V	method_1_2273	unpackResources
-		p	1	bufferedReader	resources
+		p	1		resources
 	m	(Ljava/net/URL;Ljava/lang/String;JI)V	method_1_2274	download
 		p	1		url
 		p	2		name
@@ -12646,6 +12522,7 @@ c	net/minecraft/class_1_799	net/minecraft/client/resource/ResourceDownloader
 		p	5		pass
 	m	()V	method_1_2276	shutdown
 	m	()V	run	run
+c	net/minecraft/class_1_80	ext/util/command/CommandImpulse
 c	net/minecraft/class_1_800	net/minecraft/network/packet/Packet24AddMob
 	f	I	field_1_3381	z
 	f	I	field_1_3382	id
@@ -12845,6 +12722,7 @@ c	net/minecraft/class_1_803	ext/block/ExtBlock
 		p	4		z
 	m	(I)Lnet/minecraft/class_1_803;	method_1_2285	setOpacity
 		p	1		opacity
+	m	(F)Lnet/minecraft/class_1_803;	method_1_2286	setFixedBrightness
 	m	(Lnet/minecraft/class_1_134;III)Lnet/minecraft/class_1_887;	method_1_2287	getOutlineShape
 		p	1		world
 		p	2		x
@@ -13138,8 +13016,8 @@ c	net/minecraft/class_1_806	ext/network/hub/HubServerPingThread
 	f	Ljava/lang/String;	field_1_3531	__OBFID
 	f	Ljava/lang/String;	field_1_3532	motd
 	m	(Ljava/lang/String;Ljava/lang/String;)V	<init>	
-		p	1	string1	motd
-		p	2	string2	adress
+		p	1		motd
+		p	2		adress
 	m	()V	interrupt	interrupt
 	m	(Ljava/lang/String;)Ljava/lang/String;	method_1_2350	getAdFromPingResponse
 	m	(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;	method_1_2351	getPingResponse
@@ -13154,9 +13032,9 @@ c	net/minecraft/class_1_807	ext/client/entity/player/ClientPlayerEntityFreerun
 	f	J	field_1_3541	timerStartTicks
 	f	[Lnet/minecraft/class_1_276;	field_1_3542	checkpoints
 	m	(Lnet/minecraft/client/Minecraft;Lnet/minecraft/class_1_812;Lnet/minecraft/class_1_446;)V	<init>	
-		p	1	minecraft	minecraft
-		p	2	class_1_812	world
-		p	3	class_1_446	session
+		p	1		minecraft
+		p	2		world
+		p	3		session
 	m	(Lnet/minecraft/class_1_169;)V	method_1_1365	openSignEditor
 		p	1		sign
 	m	(Lnet/minecraft/class_1_344;)V	method_1_1367	openChestMenu
@@ -13181,7 +13059,11 @@ c	net/minecraft/class_1_809	net/minecraft/client/render/texture/HttpTexture
 	m	(Ljava/lang/String;Lnet/minecraft/class_1_163;)V	<init>	
 		p	1		url
 		p	2		processor
+c	net/minecraft/class_1_81	ext/world/gen/hub/fragment/HubFragment1
 c	net/minecraft/class_1_810	ext/block/StoneSlabExtBlock
+	f	Z	field_1_3543	doubleSlab
+	m	(IIZ)V	<init>	
+		p	3		doubleSlab
 	m	(Lnet/minecraft/class_1_594;IIII)Z	method_1_2308	shouldRenderFace
 		p	1		world
 		p	2		x
@@ -13263,7 +13145,7 @@ c	net/minecraft/class_1_817	ext/network/NetworkLocation
 	f	Ljava/lang/String;	field_1_3547	host
 	f	I	field_1_3548	port
 	m	(Ljava/net/InetSocketAddress;)V	<init>	
-		p	1	inetSocketAddress	address
+		p	1		address
 	m	()I	method_1_2363	getPort
 c	net/minecraft/class_1_818	ext/world/gen/LichenGenerator
 	m	(Lnet/minecraft/class_1_134;Ljava/util/Random;III)Z	method_1_888	place
@@ -13273,6 +13155,7 @@ c	net/minecraft/class_1_818	ext/world/gen/LichenGenerator
 		p	4		y
 		p	5		z
 c	net/minecraft/class_1_819	ext/util/command/CommandFRRNLastCheckPoint
+c	net/minecraft/class_1_82	ext/world/gen/hub/fragment/HubFragment4
 c	net/minecraft/class_1_820	net/minecraft/entity/mob/MobEntity
 	f	F	field_1_3551	tilt
 	f	F	field_1_3552	forwardSpeed
@@ -13302,6 +13185,7 @@ c	net/minecraft/class_1_820	net/minecraft/entity/mob/MobEntity
 	f	F	field_1_3576	rotationSpeed
 	f	F	field_1_3577	sidewaysSpeed
 	f	D	field_1_3578	lerpZ
+	f	Z	field_1_3579	fallDamageResistant
 	f	F	field_1_3580	walkSpeed
 	f	D	field_1_3581	lerpYaw
 	f	I	field_1_3582	damagedTimer
@@ -13529,6 +13413,18 @@ c	net/minecraft/class_1_829	ext/client/gui/screen/PlayGameScreen
 		p	1		mouseX
 		p	2		mouseY
 		p	3		tickDelta
+c	net/minecraft/class_1_83	ext/client/gui/widget/SliderConfirmWidget
+	f	Lnet/minecraft/class_1_443;	field_1_733	screen
+	m	(Lnet/minecraft/class_1_443;IIIILjava/lang/String;F)V	<init>	
+		p	1		screen
+		p	5		width
+	m	(II)V	method_1_1962	mouseReleased
+		p	1		mouseX
+		p	2		mouseY
+	m	(Lnet/minecraft/client/Minecraft;II)Z	method_1_648	
+		p	1		minecraft
+		p	2		mouseX
+		p	3		mouseY
 c	net/minecraft/class_1_830	ext/block/PlantExtBlock
 	m	(II)V	<init>	
 		p	1		id
@@ -13584,8 +13480,8 @@ c	net/minecraft/class_1_831	net/minecraft/nbt/NbtIo
 		p	1		os
 c	net/minecraft/class_1_832	ext/block/TorchExtBlock
 	m	(II)V	<init>	
-		p	1	integer1	id
-		p	2	integer2	metadata
+		p	1		id
+		p	2		metadata
 	m	(Lnet/minecraft/class_1_134;III)Z	method_1_2290	canBePlaced
 		p	1		world
 		p	2		x
@@ -13632,6 +13528,11 @@ c	net/minecraft/class_1_832	ext/block/TorchExtBlock
 		p	2		x
 		p	3		y
 		p	4		z
+	m	(Lnet/minecraft/class_1_134;III)Z	method_1_2410	canSurviveOrBreak
+		p	1		world
+		p	2		x
+		p	3		y
+		p	4		z
 c	net/minecraft/class_1_833	net/minecraft/network/packet/Packet4WorldTime
 	f	J	field_1_3607	time
 	m	(Ljava/io/DataOutputStream;)V	method_1_2109	write
@@ -13642,8 +13543,8 @@ c	net/minecraft/class_1_833	net/minecraft/network/packet/Packet4WorldTime
 		p	1		handler
 c	net/minecraft/class_1_834	ext/block/SnowExtBlock
 	m	(II)V	<init>	
-		p	1	integer1	id
-		p	2	integer2	metadata
+		p	1		id
+		p	2		metadata
 	m	(Lnet/minecraft/class_1_134;IIILjava/util/Random;)V	method_1_2300	tick
 		p	1		world
 		p	2		x
@@ -13695,12 +13596,12 @@ c	net/minecraft/class_1_837	ext/block/MobSpawnerExtBlock
 c	net/minecraft/class_1_838	net/minecraft/item/SaddleItem
 	m	(I)V	<init>	
 		p	1		id
-	m	(Lnet/minecraft/class_1_263;Lnet/minecraft/class_1_820;)V	method_1_991	interact
-		p	1		stack
-		p	2		entity
 	m	(Lnet/minecraft/class_1_263;Lnet/minecraft/class_1_820;)V	method_1_1007	attack
 		p	1		stack
 		p	2		target
+	m	(Lnet/minecraft/class_1_263;Lnet/minecraft/class_1_820;)V	method_1_991	interact
+		p	1		stack
+		p	2		entity
 c	net/minecraft/class_1_839	net/minecraft/block/RedstoneTorchBlock
 	f	Z	field_1_3609	lit
 	f	Ljava/util/List;	field_1_3610	RECENT_TOGGLES
@@ -13765,6 +13666,16 @@ c	net/minecraft/class_1_839	net/minecraft/block/RedstoneTorchBlock
 		p	2		x
 		p	3		y
 		p	4		z
+c	net/minecraft/class_1_84	net/minecraft/client/render/entity/GiantRenderer
+	f	F	field_1_734	scale
+	m	(Lnet/minecraft/class_1_236;FF)V	<init>	
+		p	1		model
+		p	2		shadowSize
+		p	3		scale
+	m	(Lnet/minecraft/class_1_820;F)V	method_1_2146	applyScale
+		p	1		entity
+		p	2		scale
+	m	(Lnet/minecraft/class_1_426;F)V	method_1_649	applyScale
 c	net/minecraft/class_1_840	ext/world/gen/GrassGenerator
 	m	(Lnet/minecraft/class_1_134;Ljava/util/Random;III)Z	method_1_888	place
 		p	1		world
@@ -13951,6 +13862,17 @@ c	net/minecraft/class_1_849	net/minecraft/client/render/block/entity/BlockEntity
 		p	4		camera
 		p	5		tickDelta
 	m	()Lnet/minecraft/class_1_501;	method_1_2440	getTextRenderer
+c	net/minecraft/class_1_85	ext/network/CertUtils
+	f	Ljava/lang/String;	field_1_735	publicKey
+	f	Ljava/security/PrivateKey;	field_1_736	loadedPrivateKey
+	f	Ljava/security/PublicKey;	field_1_737	loadedPublicKey
+	m	(Ljava/lang/String;)Ljava/security/PublicKey;	method_1_650	getPublicKey
+	m	()V	method_1_651	makeKeyPail
+	m	(Ljava/lang/String;)Ljava/security/PrivateKey;	method_1_652	getKey
+	m	()V	method_1_653	loadKeys
+	m	(Ljava/lang/String;Ljava/security/PrivateKey;)Ljava/lang/String;	method_1_654	sign
+		p	1		privateKey
+	m	(Ljava/lang/String;Ljava/lang/String;)Z	method_1_655	verify
 c	net/minecraft/class_1_850	net/minecraft/nbt/NbtString
 	f	Ljava/lang/String;	field_1_3664	value
 	m	(Ljava/lang/String;)V	<init>	
@@ -14050,7 +13972,7 @@ c	net/minecraft/class_1_855	ext/block/FlowingLiquidExtBlock
 		p	3		y
 	m	(Lnet/minecraft/class_1_134;IIIII)I	method_1_2451	method_1_2451
 		p	1		world
-		p	3	integer3	y
+		p	3		y
 	m	(Lnet/minecraft/class_1_134;IIII)I	method_1_2452	method_1_2452
 		p	1		world
 	m	(Lnet/minecraft/class_1_134;IIII)V	method_1_2453	method_1_2453
@@ -14077,16 +13999,16 @@ c	net/minecraft/class_1_857	ext/client/gui/BannedGameGui
 		p	3		mouseX
 		p	4		mouseY
 c	net/minecraft/class_1_858	ext/world/gen/StonePlatformGenerator
+	m	(Lnet/minecraft/class_1_134;IIIII)V	method_1_2456	buildSphere
+		p	1		world
+	m	(Lnet/minecraft/class_1_134;II)Z	method_1_2457	isChunkWaterOnly
+		p	0		world
 	m	(Lnet/minecraft/class_1_134;Ljava/util/Random;III)Z	method_1_888	place
 		p	1		world
 		p	2		random
 		p	3		x
 		p	4		y
 		p	5		z
-	m	(Lnet/minecraft/class_1_134;IIIII)V	method_1_2456	buildSphere
-		p	1		world
-	m	(Lnet/minecraft/class_1_134;II)Z	method_1_2457	isChunkWaterOnly
-		p	0		world
 c	net/minecraft/class_1_859	net/minecraft/client/render/entity/MinecartRenderer
 	f	Lnet/minecraft/class_1_236;	field_1_3684	model
 	m	(Lnet/minecraft/class_1_635;DDDFF)V	method_1_1386	render
@@ -14097,6 +14019,19 @@ c	net/minecraft/class_1_859	net/minecraft/client/render/entity/MinecartRenderer
 		p	8		yaw
 		p	9		tickDelta
 	m	(Lnet/minecraft/class_1_139;DDDFF)V	method_1_2458	render
+c	net/minecraft/class_1_86	ext/newblock/HubDoorBlock
+	m	(ILnet/minecraft/class_1_243;)V	<init>	
+		p	1		id
+		p	2		material
+	m	(II)I	method_1_2301	getSprite
+		p	1		face
+		p	2		metadata
+	m	(Lnet/minecraft/class_1_134;IIILnet/minecraft/class_1_635;)V	method_1_2313	onEntityCollision
+		p	1		world
+		p	2		x
+		p	3		y
+		p	4		z
+		p	5		entity
 c	net/minecraft/class_1_860	net/minecraft/world/gen/feature/PlantFeature
 	f	I	field_1_3685	flower
 	m	(I)V	<init>	
@@ -14110,8 +14045,11 @@ c	net/minecraft/class_1_860	net/minecraft/world/gen/feature/PlantFeature
 c	net/minecraft/class_1_861	ext/block/IZMBlock
 	m	(Lnet/minecraft/class_1_374;Lnet/minecraft/class_1_290;)V	method_1_2459	useBlock
 		p	1		player
+		p	2		blockPos
 	m	(Lnet/minecraft/class_1_374;Lnet/minecraft/class_1_290;)Ljava/lang/String;	method_1_2460	getOveredText
 		p	1		player
+		p	2		blockPos
+	m	()I	method_1_2461	getCost
 c	net/minecraft/class_1_862	ext/util/command/CommandWorldEditSepPos1
 c	net/minecraft/class_1_863	ext/world/zm/WorldZMSpawn
 	f	Lnet/minecraft/class_1_276;	field_1_3687	spawner
@@ -14149,7 +14087,7 @@ c	net/minecraft/class_1_865	net/minecraft/client/render/model/entity/CowModel
 c	net/minecraft/class_1_866	ext/client/visuals/Visuals1606
 	f	Lnet/minecraft/class_1_801;	field_1_3694	manager
 	m	(Lnet/minecraft/class_1_801;)V	<init>	
-		p	1	class_1_801	manager
+		p	1		manager
 c	net/minecraft/class_1_867	net/minecraft/client/render/model/Polygon
 	f	Z	field_1_3695	flipNormal
 	f	I	field_1_3696	vertexCount
@@ -14168,6 +14106,15 @@ c	net/minecraft/class_1_868	net/minecraft/item/ShovelItem
 		p	1		id
 		p	2		tier
 c	net/minecraft/class_1_869	ext/util/command/CommandMCTermConn
+c	net/minecraft/class_1_87	net/minecraft/client/gui/screen/GameMenuScreen
+	f	I	field_1_739	ticks
+	f	I	field_1_740	saveStep
+	m	(Lnet/minecraft/class_1_644;)V	method_1_1486	buttonClicked
+		p	1		button
+	m	(IIF)V	method_1_1490	render
+		p	1		mouseX
+		p	2		mouseY
+		p	3		tickDelta
 c	net/minecraft/class_1_870	ext/world/gen/LowRiverGenerator
 	f	I	field_1_3700	chunkBeginX
 	f	Ljava/util/Random;	field_1_3701	rng
@@ -14175,14 +14122,14 @@ c	net/minecraft/class_1_870	ext/world/gen/LowRiverGenerator
 	f	I	field_1_3703	a
 	f	I	field_1_3704	chunkBeginZ
 	f	I	field_1_3705	chnkCoordZ
+	m	(Lnet/minecraft/class_1_134;IIII)V	method_1_2465	digSphere
+		p	1		world
 	m	(Lnet/minecraft/class_1_134;Ljava/util/Random;III)Z	method_1_888	place
 		p	1		world
 		p	2		random
 		p	3		x
 		p	4		y
 		p	5		z
-	m	(Lnet/minecraft/class_1_134;IIII)V	method_1_2465	digSphere
-		p	1		world
 c	net/minecraft/class_1_871	net/minecraft/client/render/ICuller
 	m	(DDD)V	method_1_2466	prepare
 		p	1		offsetX
@@ -14266,6 +14213,7 @@ c	net/minecraft/class_1_879	net/minecraft/isom/IsomRenderChunk
 	m	(II)V	method_1_2476	init
 		p	1		chunkX
 		p	2		chunkZ
+c	net/minecraft/class_1_88	ext/util/command/CommandGuiVersionString
 c	net/minecraft/class_1_880	ext/util/command/CommandFRRNReset
 c	net/minecraft/class_1_881	net/minecraft/block/entity/ChestBlockEntity
 	f	[Lnet/minecraft/class_1_263;	field_1_3723	inventory
@@ -14476,6 +14424,19 @@ c	net/minecraft/class_1_889	net/minecraft/client/render/ItemInHandRenderer
 		p	1		tickDelta
 	m	(F)V	method_1_2519	renderHand
 		p	1		tickDelta
+c	net/minecraft/class_1_89	ext/inventory/InventoryEssenceCloner
+	f	[Lnet/minecraft/class_1_263;	field_1_742	stackList
+	f	I	field_1_743	gridSize
+	f	Lnet/minecraft/class_1_206;	field_1_744	craftingInventory
+	m	(II)Lnet/minecraft/class_1_263;	method_1_1318	removeItem
+		p	1		slot
+		p	2		amount
+	m	(ILnet/minecraft/class_1_263;)V	method_1_1319	setItem
+		p	1		slot
+		p	2		item
+	m	(I)Lnet/minecraft/class_1_263;	method_1_1321	getItem
+		p	1		slot
+	m	(ILnet/minecraft/class_1_263;Z)V	method_1_656	setInventorySlotContents
 c	net/minecraft/class_1_890	net/minecraft/client/render/model/entity/MinecartModel
 	f	[Lnet/minecraft/class_1_255;	field_1_3749	parts
 	m	(FFFFFF)V	method_1_1062	setupAnimation
@@ -14534,14 +14495,14 @@ c	net/minecraft/class_1_891	net/minecraft/world/WorldRegion
 		p	2		y
 		p	3		z
 	m	(IIIZZ)I	method_1_2521	getRawBrightness
-		p	1	integer1	x
-		p	2	integer2	y
-		p	3	integer3	z
-		p	4	boolean4	useNeighborLight
+		p	1		x
+		p	2		y
+		p	3		z
+		p	4		useNeighborLight
 	m	(IIIZ)I	method_1_2522	
-		p	1	integer1	x
-		p	2	integer2	y
-		p	3	integer3	z
+		p	1		x
+		p	2		y
+		p	3		z
 	m	(IIIZ)I	method_1_2523	getRawBrightness
 		p	1		x
 		p	2		y
@@ -14656,6 +14617,29 @@ c	net/minecraft/class_1_899	net/minecraft/network/packet/Packet29RemoveEntity
 		p	1		input
 	m	(Lnet/minecraft/class_1_679;)V	method_1_2114	handle
 		p	1		handler
+c	net/minecraft/class_1_90	ext/entity/projectile/EntitySpear
+	f	I	field_1_746	inTile
+	f	Lnet/minecraft/class_1_820;	field_1_747	entity
+	f	I	field_1_748	yTile
+	f	I	field_1_749	zTile
+	f	I	field_1_750	xTile
+	f	Z	field_1_751	inGround
+	f	I	field_1_753	shake
+	m	(Lnet/minecraft/class_1_134;)V	<init>	
+		p	1		world
+	m	(Lnet/minecraft/class_1_134;Lnet/minecraft/class_1_820;)V	<init>	
+		p	1		world
+		p	2		entity
+	m	(Lnet/minecraft/class_1_592;)V	method_1_1866	writeCustomNbt
+		p	1		nbt
+	m	(Lnet/minecraft/class_1_592;)V	method_1_1876	readCustomNbt
+		p	1		nbt
+	m	(Lnet/minecraft/class_1_365;)V	method_1_1891	onPlayerCollision
+		p	1		player
+	m	(DDDFF)V	method_1_657	
+		p	1		velocityX
+		p	3		velocityY
+		p	5		velocityZ
 c	net/minecraft/class_1_900	ext/util/command/CommandMCCreat
 c	net/minecraft/class_1_901	net/minecraft/client/gui/screen/inventory/menu/CraftingTableMenu
 	f	Lnet/minecraft/class_1_344;	field_1_3772	resultInventory
@@ -14695,6 +14679,135 @@ c	net/minecraft/class_1_904	net/minecraft/util/math/BlockPos
 		p	1		x
 		p	2		y
 		p	3		z
+c	net/minecraft/class_1_91	ext/block/LeverExtBlock
+	m	(Lnet/minecraft/class_1_594;IIII)Z	method_1_2277	hasSignal
+		p	1		world
+		p	2		x
+		p	3		y
+		p	4		z
+		p	5		dir
+	m	(Lnet/minecraft/class_1_134;IIILnet/minecraft/class_1_365;)V	method_1_2289	startMining
+		p	1		world
+		p	2		x
+		p	3		y
+		p	4		z
+		p	5		player
+	m	(Lnet/minecraft/class_1_134;III)Z	method_1_2290	canBePlaced
+		p	1		world
+		p	2		x
+		p	3		y
+		p	4		z
+	m	(Lnet/minecraft/class_1_134;III)Lnet/minecraft/class_1_887;	method_1_2298	getCollisionShape
+		p	1		world
+		p	2		x
+		p	3		y
+		p	4		z
+	m	(Lnet/minecraft/class_1_134;IIILnet/minecraft/class_1_365;)Z	method_1_2302	use
+		p	1		world
+		p	2		x
+		p	3		y
+		p	4		z
+		p	5		player
+	m	(Lnet/minecraft/class_1_134;IIII)Z	method_1_2305	hasDirectSignal
+		p	1		world
+		p	2		x
+		p	3		y
+		p	4		z
+		p	5		dir
+	m	(Lnet/minecraft/class_1_594;III)V	method_1_2323	updateShape
+		p	1		world
+		p	2		x
+		p	3		y
+		p	4		z
+	m	(Lnet/minecraft/class_1_134;IIII)V	method_1_2325	neighborChanged
+		p	1		world
+		p	2		x
+		p	3		y
+		p	4		z
+		p	5		neighborBlock
+	m	(Lnet/minecraft/class_1_134;III)V	method_1_2334	onRemoved
+		p	1		world
+		p	2		x
+		p	3		y
+		p	4		z
+	m	(Lnet/minecraft/class_1_134;IIII)V	method_1_2335	updateMetadataOnPlaced
+		p	1		world
+		p	2		x
+		p	3		y
+		p	4		z
+		p	5		face
+	m	(Lnet/minecraft/class_1_134;III)V	method_1_2338	onAdded
+		p	1		world
+		p	2		x
+		p	3		y
+		p	4		z
+c	net/minecraft/class_1_92	net/minecraft/block/BlockGlassSounds
+	m	(Ljava/lang/String;FF)V	<init>	
+		p	1		key
+		p	2		volume
+		p	3		pitch
+c	net/minecraft/class_1_93	net/minecraft/inventory/slot/InventorySlot
+	f	I	field_1_754	id
+		c	The slot's index in its inventory
+	f	Lnet/minecraft/class_1_344;	field_1_755	inventory
+	m	(Lnet/minecraft/class_1_344;I)V	<init>	
+		p	1		inventory
+		p	2		id
+	m	()I	method_1_659	getTexture
+	m	(Lnet/minecraft/class_1_263;)Z	method_1_660	isItemAllowed
+		p	1		item
+	m	()V	method_1_661	markDirty
+	m	(Lnet/minecraft/class_1_263;)V	method_1_662	setItem
+		p	1		item
+	m	()Lnet/minecraft/class_1_263;	method_1_663	getItem
+	m	()V	method_1_664	onItemRemoved
+c	net/minecraft/class_1_94	net/minecraft/network/packet/Packet20AddPlayer
+	f	I	field_1_756	y
+	f	B	field_1_757	pitch
+	f	Ljava/lang/String;	field_1_758	name
+	f	I	field_1_759	itemInHand
+	f	I	field_1_760	id
+	f	I	field_1_761	z
+	f	I	field_1_762	x
+	f	B	field_1_763	yaw
+	m	(Lnet/minecraft/class_1_365;)V	<init>	
+		p	1		player
+	m	(Ljava/io/DataOutputStream;)V	method_1_2109	write
+		p	1		output
+	m	(Ljava/io/DataInputStream;)V	method_1_2110	read
+		p	1		input
+	m	(Lnet/minecraft/class_1_679;)V	method_1_2114	handle
+		p	1		handler
+c	net/minecraft/class_1_95	ext/util/command/CommandPlayDemoFile
+c	net/minecraft/class_1_96	ext/util/command/CommandRMode
+c	net/minecraft/class_1_97	net/minecraft/client/render/Frustum
+	f	Ljava/nio/FloatBuffer;	field_1_766	modelBuffer
+	f	Lnet/minecraft/class_1_97;	field_1_767	INSTANCE
+	f	Ljava/nio/FloatBuffer;	field_1_768	projectionBuffer
+	f	Ljava/nio/FloatBuffer;	field_1_769	clipBuffer
+	m	([[FI)V	method_1_665	normalize
+		p	1		frustum
+		p	2		face
+	m	()V	method_1_666	compute
+	m	()Lnet/minecraft/class_1_241;	method_1_667	getInstance
+c	net/minecraft/class_1_98	ext/newblock/EssenceClonerBlock
+	m	(Lnet/minecraft/class_1_134;IIILnet/minecraft/class_1_365;)Z	method_1_2302	use
+		p	1		world
+		p	2		x
+		p	3		y
+		p	4		z
+		p	5		player
+c	net/minecraft/class_1_99	ext/world/gen/SmoothStoneGenerator
+	m	(Ljava/util/Random;)Ljava/lang/String;	method_1_668	
+		p	1		random
+	m	(Ljava/util/Random;)Lnet/minecraft/class_1_263;	method_1_669	
+		p	1		random
+	m	(Lnet/minecraft/class_1_134;Ljava/util/Random;III)Z	method_1_888	place
+		p	1		world
+		p	2		random
+		p	3		x
+		p	4		y
+		p	5		z
 c	net/minecraft/client/Minecraft	net/minecraft/client/Minecraft
 	f	Lnet/minecraft/class_1_414;	field_1_526	timer
 	f	Ljava/lang/String;	field_1_527	fpsDebugInfo
@@ -14763,10 +14876,10 @@ c	net/minecraft/client/Minecraft	net/minecraft/client/Minecraft
 	f	Lnet/minecraft/class_1_740;	field_1_595	interactionManager
 	f	Z	field_1_596	appletMode
 	m	(Ljava/awt/Component;Ljava/awt/Canvas;Lnet/minecraft/client/MinecraftApplet;IIZ)V	<init>	
-		p	3	minecraftApplet	applet
-		p	4	integer4	width
-		p	5	integer5	height
-		p	6	boolean6	fullscreen
+		p	3		applet
+		p	4		width
+		p	5		height
+		p	6		fullscreen
 	m	([Ljava/lang/String;)V	main	main
 		p	0		args
 	m	()V	method_1_507	respawnPlayer
@@ -14877,30 +14990,21 @@ c	paulscode/sound/Channel	paulscode/sound/Channel
 	m	()V	rewind	rewind
 	m	(Ljavax/sound/sampled/AudioFormat;)V	setAudioFormat	setAudioFormat
 	m	()V	stop	stop
-c	paulscode/sound/codecs/CodecJOrbis	paulscode/sound/codecs/CodecJOrbis
-c	paulscode/sound/codecs/CodecWav	paulscode/sound/codecs/CodecWav
 c	paulscode/sound/CommandObject	paulscode/sound/CommandObject
 	f	I	ACTIVATE	ACTIVATE
-	f	[Z	boolArgs	boolArgs
-	f	[B	buffer	buffer
 	f	I	CHECK_FADE_VOLUMES	CHECK_FADE_VOLUMES
-	f	[Ljava/lang/Class;	classArgs	classArgs
-	f	I	Command	Command
 	f	I	CULL	CULL
+	f	I	Command	Command
 	f	I	DEQUEUE_SOUND	DEQUEUE_SOUND
 	f	I	FADE_OUT	FADE_OUT
 	f	I	FADE_OUT_IN	FADE_OUT_IN
 	f	I	FEED_RAW_AUDIO_DATA	FEED_RAW_AUDIO_DATA
-	f	[F	floatArgs	floatArgs
 	f	I	FLUSH	FLUSH
 	f	I	INITIALIZE	INITIALIZE
-	f	[I	intArgs	intArgs
 	f	I	LOAD_SOUND	LOAD_SOUND
-	f	[J	longArgs	longArgs
 	f	I	MOVE_LISTENER	MOVE_LISTENER
 	f	I	NEW_LIBRARY	NEW_LIBRARY
 	f	I	NEW_SOURCE	NEW_SOURCE
-	f	[Ljava/lang/Object;	objectArgs	objectArgs
 	f	I	PAUSE	PAUSE
 	f	I	PLAY	PLAY
 	f	I	QUEUE_SOUND	QUEUE_SOUND
@@ -14921,9 +15025,16 @@ c	paulscode/sound/CommandObject	paulscode/sound/CommandObject
 	f	I	SET_TEMPORARY	SET_TEMPORARY
 	f	I	SET_VOLUME	SET_VOLUME
 	f	I	STOP	STOP
-	f	[Ljava/lang/String;	stringArgs	stringArgs
 	f	I	TURN_LISTENER	TURN_LISTENER
 	f	I	UNLOAD_SOUND	UNLOAD_SOUND
+	f	[Z	boolArgs	boolArgs
+	f	[B	buffer	buffer
+	f	[Ljava/lang/Class;	classArgs	classArgs
+	f	[F	floatArgs	floatArgs
+	f	[I	intArgs	intArgs
+	f	[J	longArgs	longArgs
+	f	[Ljava/lang/Object;	objectArgs	objectArgs
+	f	[Ljava/lang/String;	stringArgs	stringArgs
 c	paulscode/sound/CommandThread	paulscode/sound/CommandThread
 c	paulscode/sound/FilenameURL	paulscode/sound/FilenameURL
 	m	()Ljava/lang/String;	getFilename	getFilename
@@ -14937,9 +15048,6 @@ c	paulscode/sound/ICodec	paulscode/sound/ICodec
 	m	()Lpaulscode/sound/SoundBuffer;	read	read
 	m	()Lpaulscode/sound/SoundBuffer;	readAll	readAll
 	m	(Z)V	reverseByteOrder	reverseByteOrder
-c	paulscode/sound/libraries/ChannelLWJGLOpenAL	paulscode/sound/libraries/ChannelLWJGLOpenAL
-c	paulscode/sound/libraries/LibraryLWJGLOpenAL	paulscode/sound/libraries/LibraryLWJGLOpenAL
-c	paulscode/sound/libraries/SourceLWJGLOpenAL	paulscode/sound/libraries/SourceLWJGLOpenAL
 c	paulscode/sound/Library	paulscode/sound/Library
 c	paulscode/sound/ListenerData	paulscode/sound/ListenerData
 c	paulscode/sound/MidiChannel	paulscode/sound/MidiChannel
@@ -14966,19 +15074,21 @@ c	paulscode/sound/SoundSystemLogger	paulscode/sound/SoundSystemLogger
 	m	(Ljava/lang/String;I)V	message	message
 	m	(Ljava/lang/Exception;I)V	printStackTrace	printStackTrace
 c	paulscode/sound/Source	paulscode/sound/Source
+	f	Z	GET	GET
+	f	Z	SET	SET
+	f	Z	XXX	XXX
 	f	Z	active	active
 	f	I	attModel	attModel
 	f	Lpaulscode/sound/Channel;	channel	channel
 	f	Lpaulscode/sound/ICodec;	codec	codec
-	f	F	distanceFromListener	distanceFromListener
 	f	F	distOrRoll	distOrRoll
+	f	F	distanceFromListener	distanceFromListener
 	f	F	fadeInGain	fadeInGain
 	f	J	fadeInMilis	fadeInMilis
 	f	F	fadeOutGain	fadeOutGain
 	f	J	fadeOutMilis	fadeOutMilis
 	f	Lpaulscode/sound/FilenameURL;	filenameURL	filenameURL
 	f	F	gain	gain
-	f	Z	GET	GET
 	f	J	lastFadeCheck	lastFadeCheck
 	f	Ljava/lang/Class;	libraryType	libraryType
 	f	Lpaulscode/sound/SoundSystemLogger;	logger	logger
@@ -14990,18 +15100,16 @@ c	paulscode/sound/Source	paulscode/sound/Source
 	f	Ljavax/sound/sampled/AudioFormat;	rawDataFormat	rawDataFormat
 	f	Z	rawDataStream	rawDataStream
 	f	Z	reverseByteOrder	reverseByteOrder
-	f	Z	SET	SET
 	f	Lpaulscode/sound/SoundBuffer;	soundBuffer	soundBuffer
 	f	Ljava/lang/Object;	soundSequenceLock	soundSequenceLock
 	f	Ljava/util/LinkedList;	soundSequenceQueue	soundSequenceQueue
-	f	Ljava/lang/String;	sourcename	sourcename
 	f	F	sourceVolume	sourceVolume
+	f	Ljava/lang/String;	sourcename	sourcename
 	f	Z	stopped	stopped
 	f	Z	temporary	temporary
 	f	Z	toLoop	toLoop
 	f	Z	toPlay	toPlay
 	f	Z	toStream	toStream
-	f	Z	XXX	XXX
 	m	(Ljavax/sound/sampled/AudioFormat;ZLjava/lang/String;FFFIF)V	<init>	
 		p	1		audioFormat
 	m	(Lpaulscode/sound/Source;Lpaulscode/sound/SoundBuffer;)V	<init>	
@@ -15073,3 +15181,9 @@ c	paulscode/sound/Vector3D	paulscode/sound/Vector3D
 	f	F	y	y
 	f	F	z	z
 	m	()Ljava/lang/Object;	clone	clone
+	m	()Lpaulscode/sound/Vector3D;	clone	clone
+c	paulscode/sound/codecs/CodecJOrbis	paulscode/sound/codecs/CodecJOrbis
+c	paulscode/sound/codecs/CodecWav	paulscode/sound/codecs/CodecWav
+c	paulscode/sound/libraries/ChannelLWJGLOpenAL	paulscode/sound/libraries/ChannelLWJGLOpenAL
+c	paulscode/sound/libraries/LibraryLWJGLOpenAL	paulscode/sound/libraries/LibraryLWJGLOpenAL
+c	paulscode/sound/libraries/SourceLWJGLOpenAL	paulscode/sound/libraries/SourceLWJGLOpenAL
