@@ -4,11 +4,12 @@ Mappings based on [feather](https://github.com/OrnitheMC/feather) and [FMG793's 
 
 This mappings are meant to be used in [CypressFabric](https://github.com/Cfauto28/example-mod) but they can be used with [RetroMCP](rmcp-config/SETUP.md)
 ## Features
-- Packaged mappings
-- More deobfuscated than FMG793's mappings
+- Packaged minecraft classes
+- Yarn-like
 
 ## Caveats
-- No server mappings (I'm working on them)
+- Shitty server mappings
+- Less deobfiscated then the newer version of FMG793's mappings
 
 ## Ext1605 Classes
 <picture>
